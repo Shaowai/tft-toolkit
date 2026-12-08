@@ -21,6 +21,7 @@ export interface DesktopBridge {
     onState: (cb: (s: OverlayState) => void) => () => void;
   };
   focusMain?: (hash?: string) => Promise<boolean>;
+  copy?: (text: string) => Promise<boolean>;
 }
 
 export const desktop: DesktopBridge | undefined = (window as unknown as { tftDesktop?: DesktopBridge }).tftDesktop;

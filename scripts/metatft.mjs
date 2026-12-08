@@ -85,6 +85,7 @@ try {
 const champById = new Map(set.champions.map((c) => [c.id, c]));
 const traitById = new Map(set.traits.map((t) => [t.id, t]));
 const itemById = new Map(set.items.map((i) => [i.id, i]));
+const augById = new Map((set.augments ?? []).map((a) => [a.id, a]));
 const unknown = new Map();
 const miss = (kind, id) => unknown.set(`${kind}:${id}`, (unknown.get(`${kind}:${id}`) ?? 0) + 1);
 
@@ -103,6 +104,24 @@ function resolveItem(id) {
   if (a && itemById.has(a)) return a;
   miss('裝備', id);
   return null;
+}
+function resolveAug(id) {
+  if (augById.has(id)) return id;
+  const a = aliases[id];
+  if (a && augById.has(a)) return a;
+  miss('海克斯', id);
+  return null;
+}
+function proAugments(d) {
+  const pros = [...(d?.proComps ?? [])].sort((a, b) => (a.distance ?? 9) - (b.distance ?? 9));
+  for (const p of pros) {
+    const g = p?.content?.content;
+    if (!g) continue;
+    const raw = [...(g.augments ?? []), ...(g.variations ?? []).flatMap((v) => [...(v.augments ?? []), ...(v.augments2 ?? [])])];
+    const ids = [...new Set(raw.map(resolveAug).filter(Boolean))].slice(0, 6);
+    if (ids.length) return ids;
+  }
+  return [];
 }
 const traitName = (id) => traitById.get(id)?.name ?? traitById.get(aliases[id])?.name ?? (miss('羈絆', id), null);
 const unitName = (id) => {
@@ -235,6 +254,7 @@ for (const { c, s } of candidates) {
   const nameParts = (c.name ?? []).map((n) => (n.type === 'trait' ? traitName(n.name) : unitName(n.name))).filter(Boolean);
   const name = nameParts.length ? nameParts.join(' ') : units.slice(0, 2).map((u) => champById.get(u.id).name).join(' ');
 
+  const augs = proAugments(d);
   comps.push({
     id: `metatft-${id}`,
     name,
@@ -246,6 +266,7 @@ for (const { c, s } of candidates) {
     ...(flex.length ? { flex } : {}),
     ...(levelling.length ? { levelling } : {}),
     ...(early.length ? { early } : {}),
+    ...(augs.length ? { augments: augs, augmentsNote: 'MetaTFT 高手攻略' } : {}),
     stats: {
       avgPlace: Math.round(s.avgPlace * 1000) / 1000,
       top4: Math.round(s.top4 * 10000) / 10000,

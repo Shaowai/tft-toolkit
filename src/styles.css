@@ -360,6 +360,7 @@ h4 { font-size: 13px; margin: 14px 0 6px; color: var(--muted); font-weight: 600;
 .aug-picks { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 10px; }
 .aug-pick { display: flex; align-items: center; gap: 8px; font-size: 13px; }
 .aug-pick small { display: block; font-size: 11px; }
+.aug-more summary { cursor: pointer; margin: 2px 0 4px; }
 
 .comp-board-wrap { margin-top: 12px; }
 .board.mini { --hw: 50px; --hh: 57px; --gap: 4px; padding: 16px calc(14px + (var(--hw) + var(--gap)) / 2) 8px 14px; align-items: flex-start; width: max-content; max-width: 100%; }

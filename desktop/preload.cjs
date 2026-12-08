@@ -16,4 +16,5 @@ contextBridge.exposeInMainWorld('tftDesktop', {
   },
   focusMain: (hash) => ipcRenderer.invoke('main-focus', hash === undefined ? undefined : String(hash)),
   info: () => ipcRenderer.invoke('app-info'),
+  copy: (text) => ipcRenderer.invoke('clipboard-write', String(text)),
 });

@@ -200,6 +200,10 @@ html.overlay-mode #root { height: 100vh; }
 .board.ov-board.big .hex-stars { font-size: 9px; top: -5px; }
 
 .ov-augrec h5 { margin: 0 0 4px; }
+.ov-aug-picks { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; margin-bottom: 6px; padding: 4px 8px; border-radius: 8px; border: 1px solid rgba(255, 95, 184, 0.45); background: rgba(255, 95, 184, 0.06); }
+.ov-aug-picks .ov-aug-h { color: var(--pink); margin: 0; }
+.ov-aug-picks .ov-aug { flex: none; max-width: 100%; }
+.ov-aug-sub { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
 .ov-aug-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .ov-root.v .ov-aug-cols { grid-template-columns: 1fr; }
 .ov-aug-col { border-radius: 8px; padding: 5px 6px; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--line); min-width: 0; }
@@ -214,7 +218,6 @@ html.overlay-mode #root { height: 100vh; }
 .ov-aug img { width: 24px; height: 24px; border-radius: 5px; flex: none; }
 .ov-aug-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
 .ov-aug .why { flex: none; font-style: normal; font-size: 9px; padding: 0 4px; border-radius: 6px; color: var(--muted); border: 1px solid var(--line); }
-.ov-aug .why.comp { color: var(--pink); border-color: rgba(255, 95, 184, 0.5); }
 .ov-aug .why.trait { color: var(--cyan); border-color: rgba(69, 230, 255, 0.5); }
 
 .ovh-units { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 4px; overflow-x: auto; overflow-y: hidden; padding-top: 4px; }

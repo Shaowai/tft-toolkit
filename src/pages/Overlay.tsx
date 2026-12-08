@@ -4,7 +4,7 @@ import { ChampIcon, ItemIcon, TraitBadge } from '../components/Icons';
 import { useGame } from '../data/SetDataContext';
 import { desktop, useOverlayState } from '../lib/desktop';
 import { BOARD_COLS, BOARD_ROWS } from '../lib/share';
-import { byTier, recommendAugments, useAllComps, useAugmentStats, useLockedComp } from '../lib/overlay';
+import { byTier, compAugments, recommendAugments, useAllComps, useAugmentStats, useLockedComp } from '../lib/overlay';
 import { copyText, encodeTeamCode } from '../lib/teamcode';
 import { computeTraits } from '../lib/traits';
 import type { Comp, Item } from '../types';
@@ -466,18 +466,32 @@ function CompX({ comp, onChange }: { comp: Comp; onChange: () => void }) {
 }
 
 const AUG_TIER_LABEL: Record<1 | 2 | 3, string> = { 1: '白銀', 2: '黃金', 3: '稜彩' };
-const WHY_LABEL = { comp: '陣容推薦', trait: '羈絆相關', meta: '強勢通用' };
+const WHY_LABEL = { trait: '羈絆相關', meta: '強勢通用' };
 const plain = (s: string) => s.replace(/<[^>]+>/g, '').replace(/@[^@]*@/g, '?').replace(/\s+/g, ' ').trim();
 
 function AugRecs({ comp }: { comp: Comp }) {
   const data = useGame();
   const stats = useAugmentStats();
   const rec = useMemo(() => recommendAugments(data, comp, stats), [data, comp, stats]);
+  const picks = useMemo(() => compAugments(data, comp, stats), [data, comp, stats]);
   return (
     <div className="ov-augrec">
       <h5>
         推薦強化 <small className="ov-src">依鎖定的陣容・資料：MetaTFT</small>
       </h5>
+      {picks.length > 0 && (
+        <div className="ov-aug-picks">
+          <span className="ov-aug-h">高手攻略</span>
+          {picks.map((a) => (
+            <div key={a.id} className="ov-aug" title={`${a.name}
+${plain(a.desc)}`}>
+              <img src={a.icon} alt="" />
+              <span className="ov-aug-name">{a.name}</span>
+            </div>
+          ))}
+        </div>
+      )}
+      {picks.length > 0 && <div className="ov-aug-sub">其他和羈絆相關、或整體評級高的強化</div>}
       <div className="ov-aug-cols">
         {([1, 2, 3] as const).map((t) => (
           <div key={t} className={`ov-aug-col t${t}`}>
@@ -486,7 +500,7 @@ function AugRecs({ comp }: { comp: Comp }) {
               <div key={r.aug.id} className="ov-aug" title={`${r.aug.name}（${WHY_LABEL[r.why]}${r.metaTier ? `・評級 ${r.metaTier}` : ''}）\n${plain(r.aug.desc)}`}>
                 <img src={r.aug.icon} alt="" />
                 <span className="ov-aug-name">{r.aug.name}</span>
-                <i className={`why ${r.why}`}>{r.why === 'comp' ? '陣容' : r.why === 'trait' ? '羈絆' : r.metaTier}</i>
+                <i className={`why ${r.why}`}>{r.why === 'trait' ? '羈絆' : r.metaTier}</i>
               </div>
             ))}
             {!rec[t].length && <div className="ov-empty">沒有資料</div>}

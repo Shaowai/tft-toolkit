@@ -76,7 +76,7 @@ export function useAugmentStats(): AugStatsFile | null {
   return s;
 }
 
-export type AugWhy = 'comp' | 'trait' | 'meta';
+export type AugWhy = 'trait' | 'meta';
 export interface AugRec {
   aug: Augment;
   why: AugWhy;
@@ -84,23 +84,26 @@ export interface AugRec {
 }
 const META_SCORE: Record<string, number> = { S: 5, A: 4, B: 3, C: 2, D: 1 };
 
+export function compAugments(data: GameData, comp: Comp, stats: AugStatsFile | null): Augment[] {
+  return [...new Set([...(stats?.compAugments?.[comp.id] ?? []), ...(comp.augments ?? [])])]
+    .map((id) => data.augment.get(id))
+    .filter((a): a is Augment => !!a);
+}
+
 export function recommendAugments(data: GameData, comp: Comp, stats: AugStatsFile | null, n = 3): Record<1 | 2 | 3, AugRec[]> {
   const meta = new Map((stats?.augments ?? []).map((a) => [a.id, a.metaTier ?? '']));
-  const compList = [...new Set([...(comp.augments ?? []), ...(stats?.compAugments?.[comp.id] ?? [])])];
+  const compList = compAugments(data, comp, stats).map((a) => a.id);
   const compTraits = new Set(computeTraits(comp.units, data).filter((t) => t.active).map((t) => t.trait.id));
   const scored: { rec: AugRec; score: number }[] = [];
   for (const a of data.augments) {
     if (a.tier < 1 || a.tier > 3) continue;
     const m = META_SCORE[meta.get(a.id) ?? ''] ?? 0;
-    const ci = compList.indexOf(a.id);
     const traitHit = a.traits.some((t) => compTraits.has(t));
-    if (a.traits.length && !traitHit && ci < 0) continue;
+    if (compList.includes(a.id)) continue;
+    if (a.traits.length && !traitHit) continue;
     let score: number;
     let why: AugWhy;
-    if (ci >= 0) {
-      score = 1000 - ci;
-      why = 'comp';
-    } else if (traitHit) {
+    if (traitHit) {
       score = 100 + m * 10;
       why = 'trait';
     } else {

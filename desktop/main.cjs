@@ -1,4 +1,4 @@
-const { app, BrowserWindow, Menu, protocol, net, shell, screen, ipcMain, globalShortcut } = require('electron');
+const { app, BrowserWindow, Menu, protocol, net, shell, screen, ipcMain, globalShortcut, clipboard } = require('electron');
 const fs = require('node:fs');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
@@ -333,6 +333,10 @@ function checkUpdates() {
   } catch {
   }
 }
+ipcMain.handle('clipboard-write', async (_e, text) => {
+  await clipboard.writeText(String(text ?? '').slice(0, 4000));
+  return true;
+});
 ipcMain.handle('app-info', () => ({ version: app.getVersion(), packaged: app.isPackaged, dataUrl: DATA_URL, updateStatus }));
 
 function selfTest() {
@@ -410,8 +414,13 @@ function selfTest() {
       const thr = await win.webContents.executeJavaScript('window.tftDesktop.overlay.clickThrough(true).then((s) => s.clickThrough)');
       await win.webContents.executeJavaScript('window.tftDesktop.overlay.clickThrough(false)');
       console.log(`遊戲內模式：${ovPage ?? '沒有載入'}｜置頂 ${ov.isAlwaysOnTop()}｜顯示 ${ov.isVisible()}｜穿透切換 ${thr}｜快捷鍵 ${JSON.stringify(ovKeysOk)}`);
+      const clipBefore = String((await clipboard.readText()) ?? '');
+      await ov.webContents.executeJavaScript('window.tftDesktop.copy("tft-toolkit-self-test")');
+      const copied = (await clipboard.readText()) === 'tft-toolkit-self-test';
+      await clipboard.writeText(clipBefore);
+      console.log(`複製陣容碼：${copied ? '可以' : '失敗'}`);
       clearTimeout(timer);
-      app.exit(r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
+      app.exit(copied && r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
     } catch (e) {
       fail(e.message);
     }

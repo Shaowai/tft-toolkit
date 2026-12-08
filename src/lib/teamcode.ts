@@ -1,4 +1,5 @@
 import type { GameData } from '../data/SetDataContext';
+import { desktop } from './desktop';
 import type { CompUnit } from '../types';
 
 const SLOTS = 10;
@@ -35,6 +36,7 @@ export function decodeTeamCode(raw: string, data: GameData): { ids: string[]; se
 }
 
 export async function copyText(text: string): Promise<boolean> {
+  if (desktop?.copy && (await desktop.copy(text).catch(() => false))) return true;
   try {
     await navigator.clipboard.writeText(text);
     return true;

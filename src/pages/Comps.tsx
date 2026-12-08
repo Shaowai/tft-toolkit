@@ -11,7 +11,7 @@ import { copyText, encodeTeamCode } from '../lib/teamcode';
 import { buildGuide, relatedAugments, type GuidePart } from '../lib/guide';
 import { computeTraits } from '../lib/traits';
 import { desktop } from '../lib/desktop';
-import { useLockedComp } from '../lib/overlay';
+import { compAugments, useAugmentStats, useLockedComp } from '../lib/overlay';
 import { sparkPath, trendOf, useHistory } from '../lib/history';
 import type { Comp, Tier } from '../types';
 
@@ -420,11 +420,13 @@ function CompRow({
 function CompGuide({ comp }: { comp: Comp }) {
   const data = useGame();
   const guide = useMemo(() => buildGuide(comp, data), [comp, data]);
+  const stats = useAugmentStats();
+  const listed = useMemo(() => compAugments(data, comp, stats), [data, comp, stats]);
   const related = useMemo(() => {
-    const listed = new Set(comp.augments ?? []);
-    return relatedAugments(comp, data).filter((p) => !listed.has(p.augment.id));
-  }, [comp, data]);
-  const listed = (comp.augments ?? []).map((id) => data.augment.get(id)).filter((a): a is NonNullable<typeof a> => !!a);
+    const ids = new Set(listed.map((a) => a.id));
+    return relatedAugments(comp, data).filter((p) => !ids.has(p.augment.id));
+  }, [comp, data, listed]);
+  const listedNote = stats?.compAugments?.[comp.id]?.length ? 'MetaTFT 高手攻略' : (comp.augmentsNote ?? '來源推薦');
   return (
     <div className="guide">
       {guide.length > 0 && (
@@ -448,20 +450,39 @@ function CompGuide({ comp }: { comp: Comp }) {
         <h4>推薦海克斯</h4>
         {listed.length > 0 && (
           <>
-            <div className="small muted">{comp.augmentsNote ?? '來源統計'}</div>
+            <div className="small muted">{listedNote}</div>
             <div className="aug-picks">
               {listed.map((a) => (
-                <span key={a.id} className="aug-pick">
+                <span key={a.id} className="aug-pick" title={a.desc}>
                   <AugmentIcon a={a} size={34} />
-                  <span>{a.name}</span>
+                  <span>
+                    {a.name}
+                    {a.id.endsWith('_HeroAugment') && <small className="muted">英雄專屬海克斯</small>}
+                  </span>
                 </span>
               ))}
             </div>
           </>
         )}
-        {related.length > 0 ? (
+        {related.length > 0 && listed.length > 0 && (
+          <details className="aug-more">
+            <summary className="small muted">其他和羈絆、英雄名稱有關的海克斯（{related.length}）</summary>
+            <div className="aug-picks">
+              {related.map((p) => (
+                <span key={p.augment.id} className="aug-pick" title={p.augment.desc}>
+                  <AugmentIcon a={p.augment} size={28} />
+                  <span>
+                    {p.augment.name}
+                    <small className="muted">{p.reasons.join('、')}</small>
+                  </span>
+                </span>
+              ))}
+            </div>
+          </details>
+        )}
+        {related.length > 0 && listed.length === 0 ? (
           <>
-            <div className="small muted">與陣容羈絆／英雄相關（依名稱比對，非勝率統計）</div>
+            <div className="small muted">這個陣容沒有高手攻略的推薦，以下是和羈絆、英雄名稱有關的海克斯，僅供參考</div>
             <div className="aug-picks">
               {related.map((p) => (
                 <span key={p.augment.id} className="aug-pick" title={p.augment.desc}>
