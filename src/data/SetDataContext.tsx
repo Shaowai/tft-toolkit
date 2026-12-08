@@ -1,12 +1,11 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import type { Augment, Champion, CommunityFile, Item, MetaFile, SetData, Trait, UnitStatsFile } from '../types';
+import type { Augment, Champion, CommunityFile, Item, SetData, Trait, UnitStatsFile } from '../types';
 
 export interface GameData extends SetData {
   champ: Map<string, Champion>;
   trait: Map<string, Trait>;
   item: Map<string, Item>;
   augment: Map<string, Augment>;
-  meta: MetaFile | null;
   community: CommunityFile | null;
   unitStats: UnitStatsFile | null;
 }
@@ -17,7 +16,6 @@ const BASE = import.meta.env.BASE_URL;
 
 export function SetDataProvider({ children }: { children: ReactNode }) {
   const [raw, setRaw] = useState<SetData | null>(null);
-  const [meta, setMeta] = useState<MetaFile | null>(null);
   const [community, setCommunity] = useState<CommunityFile | null>(null);
   const [unitStats, setUnitStats] = useState<UnitStatsFile | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -33,15 +31,13 @@ export function SetDataProvider({ children }: { children: ReactNode }) {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
       }),
-      optional('meta-comps.json'),
       optional('community-comps.json'),
       fetch(`${BASE}data/unit-stats.json`)
         .then((r) => (r.ok ? r.json() : null))
         .then((u) => (u && u.units ? u : null))
         .catch(() => null),
     ])
-      .then(([set, m, c, u]) => {
-        setMeta(m);
+      .then(([set, c, u]) => {
         setCommunity(c);
         setUnitStats(u);
         setRaw(set);
@@ -57,11 +53,10 @@ export function SetDataProvider({ children }: { children: ReactNode }) {
       trait: new Map(raw.traits.map((t) => [t.id, t])),
       item: new Map(raw.items.map((i) => [i.id, i])),
       augment: new Map(raw.augments.map((a) => [a.id, a])),
-      meta: meta && (meta.setNumber === undefined || meta.setNumber === raw.setNumber) ? meta : null,
       community: community && community.setNumber === raw.setNumber ? community : null,
       unitStats: unitStats && unitStats.setNumber === raw.setNumber ? unitStats : null,
     };
-  }, [raw, meta, community, unitStats]);
+  }, [raw, community, unitStats]);
 
   if (error) {
     return (

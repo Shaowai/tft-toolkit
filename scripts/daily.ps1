@@ -1,9 +1,6 @@
 ﻿param(
   [string]$Rank = 'PLATINUM',
-  [int]$Days = 3,
-  [switch]$WithRiot,
-  [int]$Minutes = 30,
-  [string]$Platform = 'tw2'
+  [int]$Days = 3
 )
 
 $ErrorActionPreference = 'Continue'
@@ -34,14 +31,6 @@ if ($code -eq 0) {
   if (Test-Path (Join-Path $root 'scripts\metatft-augments.mjs')) {
     Invoke-Step '海克斯排行' "scripts\metatft-augments.mjs --rank $Rank --days $Days" | Out-Null
   }
-}
-
-if ($WithRiot) {
-  $riot = Invoke-Step 'Riot 對戰統計' "scripts\meta.mjs all --no-prompt --platform $Platform --minutes $Minutes"
-  if ($riot -ne 0 -and (Select-String -Path $log -Pattern '金鑰' -Quiet)) {
-    "提示：金鑰可能已過期，請執行 npm run key 更新（或改用不會過期的 Personal API Key）。" | Out-File -FilePath $log -Append -Encoding utf8
-  }
-  if ($code -eq 0) { $code = $riot }
 }
 
 Get-ChildItem -Path $logDir -Filter 'daily-*.log' | Sort-Object Name -Descending | Select-Object -Skip 14 | Remove-Item -Force

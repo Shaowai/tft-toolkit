@@ -35,7 +35,7 @@ export default function AssistPage() {
 
   const comps = useMemo(() => {
     const seen = new Set<string>();
-    const all: Comp[] = [...(data.community?.comps ?? []), ...(data.meta?.comps ?? []), ...myComps];
+    const all: Comp[] = [...(data.community?.comps ?? []), ...myComps];
     const list = all.filter((c) => !seen.has(c.id) && seen.add(c.id));
     return list.length ? list : DEMO_COMPS;
   }, [data, myComps]);

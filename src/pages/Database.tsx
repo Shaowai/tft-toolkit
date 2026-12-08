@@ -116,7 +116,6 @@ const MIN_BUILD_GAMES = 200;
 function ChampMeta({ c }: { c: Champion }) {
   const data = useGame();
   const ms = data.unitStats?.units[c.id];
-  const rs = data.meta?.unitStats?.[c.id];
   const isCompleted = (id: string) => data.item.get(id)?.category === 'completed';
 
   const best = useMemo(() => {
@@ -130,17 +129,16 @@ function ChampMeta({ c }: { c: Champion }) {
     return pick ? { ...pick, low: min < MIN_BUILD_GAMES } : null;
   }, [ms, data]);
   const common = (ms?.items ?? []).filter((i) => isCompleted(i.id)).sort((a, b) => b.games - a.games).slice(0, 5);
-  const riotItems = !ms && rs ? rs.items.filter((i) => data.item.has(i.id)).slice(0, 5) : [];
 
-  const games = ms?.games ?? rs?.games;
-  const avg = ms?.avgPlace ?? rs?.avgPlace;
-  const top4 = ms?.top4 ?? rs?.top4;
+  const games = ms?.games;
+  const avg = ms?.avgPlace;
+  const top4 = ms?.top4;
   if (!games || avg == null) return null;
 
   return (
     <div className="champ-meta">
       <div className="champ-meta-line">
-        {ms ? 'MetaTFT' : '對戰統計'} {games.toLocaleString()} 場 · 平均 <b className={placeClass(avg)}>{avg.toFixed(2)}</b>
+        MetaTFT {games.toLocaleString()} 場 · 平均 <b className={placeClass(avg)}>{avg.toFixed(2)}</b>
         {top4 != null && <> · 前四 {pct(top4)}</>}
       </div>
       {best && (
@@ -159,11 +157,11 @@ function ChampMeta({ c }: { c: Champion }) {
           </span>
         </div>
       )}
-      {(common.length > 0 || riotItems.length > 0) && (
+      {common.length > 0 && (
         <div className="cm-row">
           <span className="cm-label">常出裝前 5</span>
           <span className="cm-items">
-            {(common.length ? common : riotItems).map((i, k) => (
+            {common.map((i, k) => (
               <span key={i.id} className="cm-item" title={`第 ${k + 1} 常用：${i.games.toLocaleString()} 場，平均第 ${i.avgPlace.toFixed(2)} 名`}>
                 <ItemIcon it={data.item.get(i.id)!} size={26} />
                 <small className={placeClass(i.avgPlace)}>{i.avgPlace.toFixed(2)}</small>

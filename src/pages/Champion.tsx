@@ -19,7 +19,7 @@ export default function ChampionPage() {
 
   const comps = useMemo(() => {
     if (!c) return [] as Comp[];
-    const all = [...(data.community?.comps ?? []), ...(data.meta?.comps ?? [])];
+    const all = data.community?.comps ?? [];
     return all
       .filter((x) => x.units.some((u) => u.id === c.id))
       .sort((a, b) => (a.stats?.avgPlace ?? 9) - (b.stats?.avgPlace ?? 9))

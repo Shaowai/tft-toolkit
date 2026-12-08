@@ -117,42 +117,6 @@ export interface CommunityFile {
   comps: Comp[];
 }
 
-export interface ItemStat {
-  id: string;
-  games: number;
-  avgPlace: number;
-}
-
-export interface UnitStat {
-  games: number;
-  avgPlace: number;
-  top4: number;
-  items: ItemStat[];
-}
-
-export interface AugmentStat {
-  games: number;
-  avgPlace: number;
-  top4: number;
-}
-
-export interface MetaFile {
-  generatedAt: string;
-  region: string;
-  tiers: string;
-  setNumber?: number;
-  patch?: string;
-  dateFrom?: string;
-  dateTo?: string;
-  matches: number;
-  boards?: number;
-  partialBoards?: number;
-  minGames?: number;
-  comps: Comp[];
-  unitStats?: Record<string, UnitStat>;
-  augmentStats?: Record<string, AugmentStat>;
-}
-
 export interface PlaceStats {
   games: number;
   avgPlace: number;

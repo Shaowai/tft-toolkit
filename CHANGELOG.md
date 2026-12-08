@@ -14,6 +14,14 @@
 
 ## [未發佈]
 
+（目前沒有）
+
+## [0.3.4] - 2026-12-08
+
+### 移除
+- 陣容排行的「對戰統計」分頁，以及英雄卡、組隊模擬器、英雄頁、頁尾裡用到 Riot 對戰統計的部分；陣容、英雄統計只用 MetaTFT。
+- 用 API 金鑰的腳本與指令：`npm run key`、`meta`、`meta:collect`、`meta:build`、`mystats`，`scripts/riot/`，`public/data/meta-comps.json`，每日排程的 `-WithRiot` 選項；桌面版也不再同步 `meta-comps.json`。
+
 ### 變更
 - README 依目前版本重寫：移除 API 金鑰、Riot 對戰統計收集等舊內容，改成使用說明＋精簡的開發說明。
 
@@ -70,7 +78,7 @@
 
 ### 資料來源
 - MetaTFT：陣容、出裝、站位、強化評級、繁中文字。使用條款寫明數據屬於 MetaTFT，公開轉載前要取得同意，並標明出處。
-- 對戰統計：用自己的 Riot API 金鑰在本機 `npm run meta` 收集。`.env`、`scripts/.cache`（含玩家 PUUID）不可提交。
+- 專案不使用 Riot API，也不需要任何 API 金鑰。`scripts/.cache` 是抓資料時的快取，不可提交。
 - 網站每天台灣時間 06:00 由 GitHub Actions 重新抓資料並部署；資料不提交回 repo，抓取失敗沿用網站上的舊資料。
 
 ### 發佈

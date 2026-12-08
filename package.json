@@ -1,14 +1,13 @@
 {
   "name": "tft-toolkit",
   "private": true,
-  "version": "0.3.3",
+  "version": "0.3.4",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "data": "node scripts/update-data.mjs",
-    "key": "node scripts/key.mjs",
     "app": "vite build && electron desktop/main.cjs",
     "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1",
     "shortcut:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1 -Remove",
@@ -19,11 +18,7 @@
     "schedule:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule.ps1 -Status",
     "schedule:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule.ps1 -Remove",
     "metatft": "node scripts/metatft.mjs",
-    "meta": "node scripts/meta.mjs all",
-    "meta:collect": "node scripts/meta.mjs collect",
-    "meta:build": "node scripts/meta.mjs build",
     "dist": "vite build && electron-builder --win",
-    "mystats": "node scripts/mystats.mjs",
     "history": "node scripts/history.mjs",
     "augments": "node scripts/metatft-augments.mjs"
   },
@@ -59,7 +54,6 @@
     "files": [
       "dist/**",
       "public/data/**",
-      "!public/data/my-matches.json",
       "desktop/**",
       "package.json"
     ],

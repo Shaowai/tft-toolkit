@@ -1,9 +1,6 @@
 ﻿param(
   [string]$Time = '06:00',
   [string]$Rank = 'PLATINUM',
-  [switch]$WithRiot,
-  [int]$Minutes = 30,
-  [string]$Platform = 'tw2',
   [switch]$Remove,
   [switch]$Status
 )
@@ -35,14 +32,10 @@ foreach ($n in $oldNames) { Unregister-ScheduledTask -TaskName $n -Confirm:$fals
 
 $at = [datetime]::ParseExact($Time, 'HH:mm', $null)
 $arg = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$daily`" -Rank $Rank"
-if ($WithRiot) { $arg += " -WithRiot -Minutes $Minutes -Platform $Platform" }
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg -WorkingDirectory (Split-Path -Parent $PSScriptRoot)
 $trigger = New-ScheduledTaskTrigger -Daily -At $at
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Description '從 MetaTFT 更新 TFT 陣容排行、站位與裝備（tft-toolkit）' -Force | Out-Null
 
 Write-Host "已設定：每天 $Time 從 MetaTFT 更新陣容（$Rank 以上）。"
-if ($WithRiot) {
-  Write-Host "另外會用 Riot 金鑰收集 $Minutes 分鐘對戰（伺服器 $Platform）；開發金鑰 24 小時過期，要先用 npm run key 更新。"
-}
 Write-Host '查看狀態：npm run schedule:status　移除：npm run schedule:remove'

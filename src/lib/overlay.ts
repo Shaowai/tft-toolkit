@@ -24,7 +24,7 @@ export function useAllComps(data: GameData): Comp[] {
   const { comps: mine } = useMyComps();
   return useMemo(() => {
     const seen = new Set<string>();
-    const all: Comp[] = [...(data.community?.comps ?? []), ...(data.meta?.comps ?? []), ...mine];
+    const all: Comp[] = [...(data.community?.comps ?? []), ...mine];
     const list = all.filter((c) => !seen.has(c.id) && seen.add(c.id));
     return list.length ? list : DEMO_COMPS;
   }, [data, mine]);

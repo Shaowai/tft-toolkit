@@ -404,8 +404,7 @@ function UnitEditor({
 }) {
   const data = useGame();
   const c = data.champ.get(unit.id)!;
-  const stat = data.meta?.unitStats?.[unit.id];
-  const popular = (stat?.items?.length ? stat.items : data.unitStats?.units[unit.id]?.items ?? [])
+  const popular = (data.unitStats?.units[unit.id]?.items ?? [])
     .filter((s) => data.item.has(s.id))
     .slice(0, 6);
   return (

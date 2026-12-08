@@ -16,12 +16,8 @@ import { sparkPath, trendOf, useHistory } from '../lib/history';
 import type { Comp, Tier } from '../types';
 
 const TIERS: Tier[] = ['S', 'A', 'B', 'C', 'D', 'X'];
-const RANK_NAME: Record<string, string> = {
-  challenger: '菁英', grandmaster: '宗師', master: '大師', diamond: '鑽石', emerald: '翡翠', platinum: '白金',
-};
-const rankLabel = (tiers: string) => tiers.split(/[/,]/).map((t) => RANK_NAME[t] ?? t).join('／');
 
-type Source = 'metatft' | 'opgg' | 'riot' | 'demo' | 'custom' | 'fav';
+type Source = 'metatft' | 'opgg' | 'demo' | 'custom' | 'fav';
 type Sort = 'tier' | 'avgPlace' | 'playRate' | 'top4';
 
 const pct = (v?: number) => (v == null ? '—' : `${(v * 100).toFixed(1)}%`);
@@ -29,7 +25,6 @@ const pct = (v?: number) => (v == null ? '—' : `${(v * 100).toFixed(1)}%`);
 export default function CompsPage() {
   const data = useGame();
   const { comps: myComps, remove, replaceAll } = useMyComps();
-  const hasMeta = !!data.meta?.comps.length;
   const community = data.community;
   const communityCount = (s: string) => community?.comps.filter((c) => c.source === s).length ?? 0;
   const { favs, isFav, toggle: toggleFav } = useFavorites();
@@ -39,10 +34,9 @@ export default function CompsPage() {
     if (openParam) {
       const hit = community?.comps.find((c) => c.id === openParam);
       if (hit) return hit.source === 'opgg' ? 'opgg' : 'metatft';
-      if (data.meta?.comps.some((c) => c.id === openParam)) return 'riot';
       if (favs.some((c) => c.id === openParam)) return 'fav';
     }
-    return community ? 'metatft' : hasMeta ? 'riot' : 'demo';
+    return community ? 'metatft' : 'demo';
   };
   const [source, setSource] = useState<Source>(initialSource);
   const [q, setQ] = useState('');
@@ -79,13 +73,11 @@ export default function CompsPage() {
   const list: Comp[] =
     source === 'metatft' || source === 'opgg'
       ? community?.comps.filter((c) => c.source === source) ?? []
-      : source === 'riot'
-        ? data.meta?.comps ?? []
-        : source === 'demo'
-          ? DEMO_COMPS
-          : source === 'fav'
-            ? favs
-            : myComps;
+      : source === 'demo'
+        ? DEMO_COMPS
+        : source === 'fav'
+          ? favs
+          : myComps;
   const srcInfo = source === 'metatft' || source === 'opgg' ? community?.sources[source] : undefined;
   const styles = useMemo(() => [...new Set(list.map((c) => c.style).filter(Boolean))] as string[], [list]);
 
@@ -154,9 +146,6 @@ export default function CompsPage() {
               OP.GG
             </button>
           )}
-          <button className={source === 'riot' ? 'on' : ''} onClick={() => setSource('riot')} disabled={!hasMeta} title={hasMeta ? '' : '尚未產生統計資料，請執行 npm run meta'}>
-            對戰統計
-          </button>
           <button className={source === 'demo' ? 'on' : ''} onClick={() => setSource('demo')}>示範陣容</button>
           <button className={source === 'fav' ? 'on' : ''} onClick={() => setSource('fav')}>★ 我的最愛（{favs.length}）</button>
           <button className={source === 'custom' ? 'on' : ''} onClick={() => setSource('custom')}>我的陣容（{myComps.length}）</button>
@@ -175,26 +164,9 @@ export default function CompsPage() {
           </span>
         </div>
       )}
-      {source === 'riot' && data.meta && (
-        <div className="banner">
-          統計自 {data.meta.region.toUpperCase()}
-          {data.meta.tiers ? ` ${rankLabel(data.meta.tiers)}` : ''}
-          {data.meta.patch
-            ? `、遊戲版本 ${data.meta.patch}`
-            : data.meta.dateFrom && data.meta.dateTo
-              ? `、${new Date(data.meta.dateFrom).toLocaleDateString('zh-TW')}～${new Date(data.meta.dateTo).toLocaleDateString('zh-TW')} 的對戰`
-              : ''}
-          ，共 {data.meta.matches.toLocaleString()} 場排位
-          {data.meta.boards
-            ? `（${data.meta.boards.toLocaleString()} 個盤面${data.meta.partialBoards ? `，其中 ${data.meta.partialBoards} 個沒站滿人口的盤面不列入` : ''}，陣容至少出現 ${data.meta.minGames} 次才列入）`
-            : ''}，產生於{' '}
-          {new Date(data.meta.generatedAt).toLocaleString('zh-TW')}。評級已依樣本數校正，場數少的陣容會被拉向平均。
-        </div>
-      )}
       {source === 'demo' && (
         <div className="banner warn">
-          以下為依羈絆手動編排的<b>示範陣容</b>，評級<b>不是</b>實際勝率統計。要看真實主流陣容，請用 Riot API 金鑰執行{' '}
-          <code>npm run meta</code>（說明見 README），或自己整理後存成「我的陣容」。
+          以下為依羈絆手動編排的<b>示範陣容</b>，評級<b>不是</b>實際勝率統計。要看真實主流陣容請切到 MetaTFT，或自己整理後存成「我的陣容」。
         </div>
       )}
       {source === 'fav' && (

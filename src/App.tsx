@@ -125,8 +125,7 @@ function Shell() {
       </Routes>
       <footer className="footer muted small">
         遊戲資料來自 {data.source === 'ddragon' ? 'Riot Data Dragon ＋ 社群整理的羈絆資料' : 'CommunityDragon'}（
-        {new Date(data.fetchedAt).toLocaleDateString('zh-TW')} 更新）
-        {data.meta ? `；對戰統計透過 Riot Games API 取得（${new Date(data.meta.generatedAt).toLocaleDateString('zh-TW')}）` : ''}。
+        {new Date(data.fetchedAt).toLocaleDateString('zh-TW')} 更新）。
         社群陣容、出裝、站位與強化評級整理自{' '}
         <a href="https://www.metatft.com/" target="_blank" rel="noreferrer">
           MetaTFT

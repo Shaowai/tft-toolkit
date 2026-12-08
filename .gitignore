@@ -4,7 +4,6 @@ dist
 *.local
 scripts/.cache
 release
-public/data/my-matches.json
 *.log
 .claude
 *.tsbuildinfo

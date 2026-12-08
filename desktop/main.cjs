@@ -10,7 +10,7 @@ const DEV = process.argv.includes('--dev');
 const DEV_URL = 'http://localhost:5173/';
 const PKG = require('../package.json');
 const DATA_URL = process.env.TFT_DATA_URL ?? PKG.tftToolkit?.dataUrl ?? '';
-const SYNC_FILES = ['set.json', 'community-comps.json', 'unit-stats.json', 'meta-comps.json', 'comp-history.json', 'augment-stats.json'];
+const SYNC_FILES = ['set.json', 'community-comps.json', 'unit-stats.json', 'comp-history.json', 'augment-stats.json'];
 const userData = () => path.join(app.getPath('userData'), 'data');
 
 const settingsFile = () => path.join(app.getPath('userData'), 'overlay-settings.json');
