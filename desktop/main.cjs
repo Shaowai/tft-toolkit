@@ -111,8 +111,10 @@ function createWindow() {
   win.webContents.on('before-input-event', (e, input) => {
     if (input.type !== 'keyDown') return;
     if (input.key === 'F5' || (input.control && input.key.toLowerCase() === 'r')) {
-      win.webContents.reload();
       e.preventDefault();
+      if (installUpdate()) return;
+      win.webContents.reload();
+      checkUpdates();
     } else if (input.key === 'F12') {
       win.webContents.toggleDevTools();
       e.preventDefault();
@@ -338,7 +340,11 @@ function updateLogger() {
   return { info: line('INFO'), warn: line('WARN'), error: line('ERROR'), debug: () => {} };
 }
 function checkUpdates() {
-  if (!app.isPackaged || ['checking', 'downloading', 'ready'].includes(updateState.status)) return;
+  if (['checking', 'downloading', 'ready'].includes(updateState.status)) return;
+  if (!app.isPackaged) {
+    setUpdate({ status: 'error', error: '開發模式不檢查更新' });
+    return;
+  }
   try {
     if (!updater) {
       updater = require('electron-updater').autoUpdater;
@@ -364,11 +370,12 @@ ipcMain.handle('update-check', () => {
   checkUpdates();
   return { ...updateState, current: app.getVersion() };
 });
-ipcMain.handle('update-install', () => {
+function installUpdate() {
   if (updateState.status !== 'ready' || !updater) return false;
   setImmediate(() => updater.quitAndInstall(true, true));
   return true;
-});
+}
+ipcMain.handle('update-install', () => installUpdate());
 ipcMain.handle('clipboard-write', async (_e, text) => {
   await clipboard.writeText(String(text ?? '').slice(0, 4000));
   return true;
@@ -459,9 +466,15 @@ function selfTest() {
       await new Promise((r) => setTimeout(r, 400));
       const upd = await win.webContents.executeJavaScript("document.querySelector('.upd-btn.ready')?.textContent ?? ''");
       setUpdate({ status: 'idle', version: '', percent: 0 });
-      console.log(`更新按鈕：${upd || '沒有出現'}`);
+      await new Promise((r) => setTimeout(r, 400));
+      const chk = await win.webContents.executeJavaScript("document.querySelector('.upd-btn.check')?.textContent ?? ''");
+      console.log(`更新按鈕：${upd || '沒有出現'}｜平常：${chk || '沒有出現'}`);
+      win.webContents.sendInputEvent({ type: 'keyDown', keyCode: 'F5' });
+      await new Promise((r) => setTimeout(r, 600));
+      const f5 = updateState.status === 'error' && /開發模式/.test(updateState.error);
+      console.log(`F5 觸發檢查更新：${f5 ? '可以' : '沒有'}`);
       clearTimeout(timer);
-      app.exit(copied && /9\.9\.9/.test(upd) && r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
+      app.exit(copied && /9\.9\.9/.test(upd) && /檢查更新/.test(chk) && f5 && r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
     } catch (e) {
       fail(e.message);
     }

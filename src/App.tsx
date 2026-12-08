@@ -74,7 +74,7 @@ function UpdateBadge() {
   if (!u) return null;
   if (u.status === 'ready') {
     return (
-      <button className="upd-btn ready" onClick={() => desktop?.update?.install()} title={`新版 v${u.version} 已下載完成，按一下重新啟動並安裝（不按的話，下次關閉程式時也會自動安裝）`}>
+      <button className="upd-btn ready" onClick={() => desktop?.update?.install()} title={`新版 v${u.version} 已下載完成，按一下或按 F5 重新啟動並安裝（不按的話，下次關閉程式時也會自動安裝）`}>
         ⟳<span className="upd-label"> 更新到 v{u.version}</span>
       </button>
     );
@@ -86,7 +86,22 @@ function UpdateBadge() {
       </span>
     );
   }
-  return null;
+  if (u.status === 'checking') {
+    return (
+      <span className="upd-btn" title="正在檢查有沒有新版">
+        ⟳<span className="upd-label"> 檢查中…</span>
+      </span>
+    );
+  }
+  return (
+    <button
+      className="upd-btn check"
+      onClick={() => desktop?.update?.check()}
+      title={`目前 v${u.current}${u.status === 'latest' ? '，已是最新版' : ''}${u.status === 'error' ? `，上次檢查失敗：${u.error}` : ''}。按一下（或按 F5）檢查更新`}
+    >
+      ⟳<span className="upd-label"> {u.status === 'latest' ? '已是最新' : '檢查更新'}</span>
+    </button>
+  );
 }
 
 function VersionLine() {
@@ -97,7 +112,7 @@ function VersionLine() {
     checking: '檢查更新中…',
     latest: '已是最新版',
     downloading: `下載新版 v${u.version}：${u.percent}%`,
-    ready: `新版 v${u.version} 已下載，關閉程式或按上方「更新」即可安裝`,
+    ready: `新版 v${u.version} 已下載，按上方「更新」、按 F5 或關閉程式即可安裝`,
     error: '檢查更新失敗',
   };
   const canCheck = u.status === 'idle' || u.status === 'latest' || u.status === 'error';

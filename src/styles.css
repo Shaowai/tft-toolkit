@@ -866,6 +866,8 @@ button.big { font-size: 15px; padding: 10px 18px; border-radius: 10px; }
 .upd-btn { flex: none; padding: 5px 12px; border-radius: 16px; font-size: 13px; white-space: nowrap; color: var(--muted); border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); }
 .upd-btn.ready { cursor: pointer; color: #1a1030; font-weight: 700; border-color: transparent; background: linear-gradient(90deg, var(--cyan), var(--pink)); box-shadow: 0 0 12px rgba(255, 95, 184, 0.45); }
 .upd-btn.ready:hover { filter: brightness(1.1); }
+.upd-btn.check { cursor: pointer; }
+.upd-btn.check:hover { color: var(--text); border-color: rgba(69, 230, 255, 0.4); }
 .ver-line { margin: 8px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .ver-line .link-btn { background: none; border: 0; padding: 0; color: var(--cyan); cursor: pointer; font: inherit; text-decoration: underline; }
 
