@@ -3,7 +3,7 @@ import { HashRouter, Navigate, NavLink, Route, Routes, useLocation } from 'react
 import { chibiImg, useIonicChibis } from './components/Chibi';
 import { ChibiDock } from './components/ChibiDock';
 import { SetDataProvider, useGame } from './data/SetDataContext';
-import { desktop, DOWNLOAD_URL, useOverlayState } from './lib/desktop';
+import { desktop, DOWNLOAD_URL, useOverlayState, useUpdateState } from './lib/desktop';
 import { useFx } from './lib/fx';
 import AssistPage from './pages/Assist';
 import AugmentsPage from './pages/Augments';
@@ -69,6 +69,56 @@ function GameModeButton() {
   );
 }
 
+function UpdateBadge() {
+  const u = useUpdateState();
+  if (!u) return null;
+  if (u.status === 'ready') {
+    return (
+      <button className="upd-btn ready" onClick={() => desktop?.update?.install()} title={`新版 v${u.version} 已下載完成，按一下重新啟動並安裝（不按的話，下次關閉程式時也會自動安裝）`}>
+        ⟳<span className="upd-label"> 更新到 v{u.version}</span>
+      </button>
+    );
+  }
+  if (u.status === 'downloading') {
+    return (
+      <span className="upd-btn" title={`正在背景下載新版 v${u.version}，下載完會出現「更新」按鈕`}>
+        ⬇<span className="upd-label"> 下載新版 {u.percent}%</span>
+      </span>
+    );
+  }
+  return null;
+}
+
+function VersionLine() {
+  const u = useUpdateState();
+  if (!u) return null;
+  const text: Record<typeof u.status, string> = {
+    idle: '',
+    checking: '檢查更新中…',
+    latest: '已是最新版',
+    downloading: `下載新版 v${u.version}：${u.percent}%`,
+    ready: `新版 v${u.version} 已下載，關閉程式或按上方「更新」即可安裝`,
+    error: '檢查更新失敗',
+  };
+  const canCheck = u.status === 'idle' || u.status === 'latest' || u.status === 'error';
+  return (
+    <p className="ver-line">
+      桌面版 v{u.current}
+      {text[u.status] && <span title={u.status === 'error' ? u.error : undefined}>・{text[u.status]}</span>}
+      {canCheck && (
+        <button className="link-btn" onClick={() => desktop?.update?.check()}>
+          檢查更新
+        </button>
+      )}
+      {u.status === 'error' && (
+        <a href={DOWNLOAD_URL} target="_blank" rel="noreferrer">
+          手動下載最新版
+        </a>
+      )}
+    </p>
+  );
+}
+
 function DownloadButton() {
   if (desktop) return null;
   return (
@@ -102,6 +152,7 @@ function Shell() {
         </nav>
         <MoreMenu />
         <GameModeButton />
+        <UpdateBadge />
         <DownloadButton />
         <button className={`fx-toggle ${fx ? 'on' : ''}`} onClick={() => setFx(!fx)} title="背景光暈、動畫與應援小人">
           ✦<span className="fx-label"> 特效{fx ? '開' : '關'}</span>
@@ -131,6 +182,7 @@ function Shell() {
           MetaTFT
         </a>
         ，強化評級由原作者編寫；本工具與 MetaTFT 無關，數據的著作權屬於原作者。
+        <VersionLine />
         <p className="legal">
           聯盟戰棋小工具並未獲得 Riot Games 認可，亦不代表 Riot Games 或任何官方參與製作、管理 Riot Games 遊戲之人員的觀點或意見。Riot Games
           及所有相關財產均為 Riot Games, Inc. 的商標或註冊商標。

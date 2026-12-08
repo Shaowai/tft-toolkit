@@ -321,23 +321,59 @@ async function syncData() {
   return changed;
 }
 
-let updateStatus = '';
-function checkUpdates() {
-  if (!app.isPackaged) return;
+let updateState = { status: 'idle', version: '', percent: 0, error: '' };
+let updater = null;
+function setUpdate(patch) {
+  updateState = { ...updateState, ...patch };
+  const st = { ...updateState, current: app.getVersion() };
+  for (const w of BrowserWindow.getAllWindows()) if (!w.isDestroyed()) w.webContents.send('update-state', st);
+}
+function updateLogger() {
+  const file = path.join(app.getPath('userData'), 'update.log');
   try {
-    const { autoUpdater } = require('electron-updater');
-    autoUpdater.on('update-available', (i) => (updateStatus = `下載新版 ${i.version} 中…`));
-    autoUpdater.on('update-downloaded', (i) => (updateStatus = `新版 ${i.version} 已下載，關閉程式後自動安裝`));
-    autoUpdater.on('error', () => (updateStatus = ''));
-    autoUpdater.checkForUpdatesAndNotify().catch(() => {});
-  } catch {
+    if (fs.statSync(file).size > 200_000) fs.rmSync(file);
+  } catch {}
+  const line = (lvl) => (m) => fs.appendFile(file, `${new Date().toISOString()} ${lvl} ${m}
+`, () => {});
+  return { info: line('INFO'), warn: line('WARN'), error: line('ERROR'), debug: () => {} };
+}
+function checkUpdates() {
+  if (!app.isPackaged || ['checking', 'downloading', 'ready'].includes(updateState.status)) return;
+  try {
+    if (!updater) {
+      updater = require('electron-updater').autoUpdater;
+      updater.logger = updateLogger();
+      updater.autoInstallOnAppQuit = true;
+      updater.on('checking-for-update', () => setUpdate({ status: 'checking', error: '' }));
+      updater.on('update-not-available', () => setUpdate({ status: 'latest' }));
+      updater.on('update-available', (i) => setUpdate({ status: 'downloading', version: i.version, percent: 0 }));
+      updater.on('download-progress', (p) => {
+        const percent = Math.floor(p.percent ?? 0);
+        if (percent !== updateState.percent) setUpdate({ status: 'downloading', percent });
+      });
+      updater.on('update-downloaded', (i) => setUpdate({ status: 'ready', version: i.version, percent: 100 }));
+      updater.on('error', (e) => setUpdate({ status: 'error', error: String(e?.message ?? e).slice(0, 200) }));
+    }
+    updater.checkForUpdates().catch(() => {});
+  } catch (e) {
+    setUpdate({ status: 'error', error: String(e?.message ?? e).slice(0, 200) });
   }
 }
+ipcMain.handle('update-state', () => ({ ...updateState, current: app.getVersion() }));
+ipcMain.handle('update-check', () => {
+  checkUpdates();
+  return { ...updateState, current: app.getVersion() };
+});
+ipcMain.handle('update-install', () => {
+  if (updateState.status !== 'ready' || !updater) return false;
+  setImmediate(() => updater.quitAndInstall(true, true));
+  return true;
+});
 ipcMain.handle('clipboard-write', async (_e, text) => {
   await clipboard.writeText(String(text ?? '').slice(0, 4000));
   return true;
 });
-ipcMain.handle('app-info', () => ({ version: app.getVersion(), packaged: app.isPackaged, dataUrl: DATA_URL, updateStatus }));
+ipcMain.handle('app-info', () => ({ version: app.getVersion(), packaged: app.isPackaged, dataUrl: DATA_URL }));
 
 function selfTest() {
   const fail = (msg) => {
@@ -419,8 +455,13 @@ function selfTest() {
       const copied = (await clipboard.readText()) === 'tft-toolkit-self-test';
       await clipboard.writeText(clipBefore);
       console.log(`複製陣容碼：${copied ? '可以' : '失敗'}`);
+      setUpdate({ status: 'ready', version: '9.9.9' });
+      await new Promise((r) => setTimeout(r, 400));
+      const upd = await win.webContents.executeJavaScript("document.querySelector('.upd-btn.ready')?.textContent ?? ''");
+      setUpdate({ status: 'idle', version: '', percent: 0 });
+      console.log(`更新按鈕：${upd || '沒有出現'}`);
       clearTimeout(timer);
-      app.exit(copied && r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
+      app.exit(copied && /9\.9\.9/.test(upd) && r.rows && champ && smeech && assist && desk === '有桌面功能' && ovPage && ov.isAlwaysOnTop() && thr && hSize.height === BAR_H && eSize.height > 200 && /^[1-9]/.test(picker) && vSize.height > vSize.width ? 0 : 1);
     } catch (e) {
       fail(e.message);
     }
@@ -455,6 +496,7 @@ if (!app.requestSingleInstanceLock()) {
     createWindow();
     registerOverlayKeys();
     checkUpdates();
+    setInterval(checkUpdates, 3 * 3600_000);
     if (process.argv.includes('--self-test')) selfTest();
   });
   app.on('window-all-closed', () => app.quit());

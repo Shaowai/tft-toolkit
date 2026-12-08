@@ -22,6 +22,20 @@ export interface DesktopBridge {
   };
   focusMain?: (hash?: string) => Promise<boolean>;
   copy?: (text: string) => Promise<boolean>;
+  update?: {
+    state: () => Promise<UpdateState>;
+    check: () => Promise<UpdateState>;
+    install: () => Promise<boolean>;
+    onState: (cb: (s: UpdateState) => void) => () => void;
+  };
+}
+
+export interface UpdateState {
+  status: 'idle' | 'checking' | 'latest' | 'downloading' | 'ready' | 'error';
+  version: string;
+  percent: number;
+  error: string;
+  current: string;
 }
 
 export const desktop: DesktopBridge | undefined = (window as unknown as { tftDesktop?: DesktopBridge }).tftDesktop;
@@ -33,6 +47,17 @@ export function useOverlayState(): OverlayState | null {
     if (!o) return;
     o.state().then(setS);
     return o.onState(setS);
+  }, []);
+  return s;
+}
+
+export function useUpdateState(): UpdateState | null {
+  const [s, setS] = useState<UpdateState | null>(null);
+  useEffect(() => {
+    const u = desktop?.update;
+    if (!u) return;
+    u.state().then(setS);
+    return u.onState(setS);
   }, []);
   return s;
 }

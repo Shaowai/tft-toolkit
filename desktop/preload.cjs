@@ -17,4 +17,14 @@ contextBridge.exposeInMainWorld('tftDesktop', {
   focusMain: (hash) => ipcRenderer.invoke('main-focus', hash === undefined ? undefined : String(hash)),
   info: () => ipcRenderer.invoke('app-info'),
   copy: (text) => ipcRenderer.invoke('clipboard-write', String(text)),
+  update: {
+    state: () => ipcRenderer.invoke('update-state'),
+    check: () => ipcRenderer.invoke('update-check'),
+    install: () => ipcRenderer.invoke('update-install'),
+    onState: (cb) => {
+      const fn = (_e, st) => cb(st);
+      ipcRenderer.on('update-state', fn);
+      return () => ipcRenderer.removeListener('update-state', fn);
+    },
+  },
 });
