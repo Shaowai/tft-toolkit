@@ -160,7 +160,7 @@ html.overlay-mode #root { height: 100vh; }
 .board.ov-board .hex-cell.filled .hex-inner img { inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px); }
 .ov-board-dot { position: absolute; right: 1px; bottom: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 4px var(--pink); pointer-events: none; }
 
-.ov-root.h .ov-head { padding: 0 4px 0 8px; gap: 8px; height: 44px; box-sizing: border-box; flex: none; }
+.ov-root.h .ov-head { padding: 0 4px 0 8px; gap: 8px; height: 58px; box-sizing: border-box; flex: none; }
 .ov-root.h.closed .ov-head { border-bottom: 0; }
 .ov-root.h .ov-btns { margin-left: auto; flex: none; }
 .ov-root.h .ov-body { padding: 8px 10px 10px; overflow-y: auto; overflow-x: hidden; }
@@ -171,10 +171,16 @@ html.overlay-mode #root { height: 100vh; }
 .ovb-comp .tier-badge { width: 20px; height: 20px; font-size: 11px; }
 .ovb-name { font-size: 13px; overflow: hidden; text-overflow: ellipsis; flex: 0 1 auto; min-width: 40px; max-width: 170px; }
 .ovb-comp .ov-mini { -webkit-app-region: no-drag; padding: 3px 12px; font-size: 12px; }
-.ovb-units { -webkit-app-region: no-drag; display: flex; gap: 3px; min-width: 0; overflow: hidden; cursor: pointer; flex: 0 1 auto; }
+.ovb-units { -webkit-app-region: no-drag; display: flex; align-items: flex-start; gap: 2px; min-width: 0; overflow: hidden; cursor: pointer; flex: 0 1 auto; padding-top: 5px; height: 50px; box-sizing: border-box; }
+.ovb-col { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 30px; }
+.ovb-col.carry { padding: 0 1px 1px; border-radius: 5px; background: rgba(255, 95, 184, 0.1); box-shadow: inset 0 0 0 1px rgba(255, 95, 184, 0.3); }
 .ovb-u { position: relative; flex: none; width: 28px; height: 28px; border-radius: 5px; border: 1.5px solid var(--line); overflow: visible; }
 .ovb-u img { width: 100%; height: 100%; border-radius: 4px; display: block; }
-.ovb-u.carry::after { content: ''; position: absolute; right: -2px; bottom: -2px; width: 7px; height: 7px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 4px var(--pink); }
+.ovb-items { display: flex; gap: 1px; }
+.ovb-items img { width: 13px; height: 13px; border-radius: 2px; border: 1px solid rgba(0, 0, 0, 0.6); display: block; }
+.ov-copy { white-space: nowrap; min-width: 34px; }
+.ov-copy.ok { color: #7dffb0 !important; border-color: rgba(125, 255, 176, 0.5) !important; }
+.ov-copy.fail { color: #ff8a8a !important; }
 .ovb-u i { position: absolute; left: 0; right: 0; top: -6px; text-align: center; font-size: 8px; font-style: normal; color: #ffd76a; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 
 .ovx { display: flex; flex-direction: column; gap: 8px; }

@@ -133,7 +133,7 @@ const ovCfg = () => {
   }
   return c;
 };
-const BAR_H = 46;
+const BAR_H = 60;
 const OV_MIN = { h: [420, BAR_H], v: [260, 220] };
 function ovDefaultBounds(layout) {
   const { workArea: a } = screen.getPrimaryDisplay();

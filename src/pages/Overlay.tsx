@@ -5,6 +5,7 @@ import { useGame } from '../data/SetDataContext';
 import { desktop, useOverlayState } from '../lib/desktop';
 import { BOARD_COLS, BOARD_ROWS } from '../lib/share';
 import { byTier, recommendAugments, useAllComps, useAugmentStats, useLockedComp } from '../lib/overlay';
+import { copyText, encodeTeamCode } from '../lib/teamcode';
 import { computeTraits } from '../lib/traits';
 import type { Comp, Item } from '../types';
 import './Overlay.css';
@@ -85,6 +86,7 @@ export default function OverlayPage() {
         )}
         {H && st?.clickThrough && <span className="ov-through-tag">穿透中 · {keys.through}</span>}
         <span className="ov-btns">
+          {showComp && <CopyCodeButton comp={comp} />}
           {H && (
             <button className="ov-expand" title={expanded ? '收合成細條' : '往下展開：站位、出裝、推薦強化'} onClick={() => ov?.expand()}>
               {expanded ? '▲' : '▼'}
@@ -330,6 +332,26 @@ function CompView({ comp, onChange }: { comp: Comp; onChange: () => void }) {
   );
 }
 
+function CopyCodeButton({ comp }: { comp: Comp }) {
+  const data = useGame();
+  const [done, setDone] = useState<'' | 'ok' | 'fail'>('');
+  useEffect(() => {
+    if (!done) return;
+    const t = setTimeout(() => setDone(''), 1600);
+    return () => clearTimeout(t);
+  }, [done]);
+  const copy = async () => setDone((await copyText(encodeTeamCode(comp.units, data))) ? 'ok' : 'fail');
+  return (
+    <button
+      className={`ov-copy ${done}`}
+      title={done === 'ok' ? '已複製陣容碼' : done === 'fail' ? '複製失敗，請到主視窗的陣容排行複製' : '複製陣容碼：到遊戲的隊伍規劃器按「貼上」'}
+      onClick={copy}
+    >
+      {done === 'ok' ? '✓' : done === 'fail' ? '✕' : '📋'}
+    </button>
+  );
+}
+
 function BarComp({ comp, onClick }: { comp: Comp; onClick: () => void }) {
   const data = useGame();
   const units = comp.units
@@ -342,11 +364,18 @@ function BarComp({ comp, onClick }: { comp: Comp; onClick: () => void }) {
       <span className="ovb-units" onClick={onClick} title="點一下展開看站位、出裝、推薦強化">
         {units.map((u, i) => {
           const ch = data.champ.get(u.id)!;
-          const items = (u.items ?? []).map((id) => data.item.get(id)?.name).filter(Boolean);
+          const items = (u.items ?? []).map((id) => data.item.get(id)).filter((it): it is Item => !!it);
           return (
-            <span key={`${u.id}-${i}`} className={`ovb-u cost-b-${ch.cost} ${items.length ? 'carry' : ''}`} title={items.length ? `${ch.name}：${items.join('、')}` : ch.name}>
-              <img src={ch.icon} alt={ch.name} />
-              {u.star === 3 && <i>3★</i>}
+            <span key={`${u.id}-${i}`} className={`ovb-col ${items.length ? 'carry' : ''}`} title={items.length ? `${ch.name}：${items.map((it) => it.name).join('、')}` : ch.name}>
+              <span className={`ovb-u cost-b-${ch.cost}`}>
+                <img src={ch.icon} alt={ch.name} />
+                {u.star === 3 && <i>3★</i>}
+              </span>
+              {items.length > 0 && (
+                <span className="ovb-items">
+                  {items.map((it, k) => <img key={k} src={it.icon} alt={it.name} />)}
+                </span>
+              )}
             </span>
           );
         })}
