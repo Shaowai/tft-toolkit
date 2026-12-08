@@ -1,0 +1,9006 @@
+{
+ "snapshotAt": "2026-12-07",
+ "fetchedAt": "2026-12-07T08:38:09.376Z",
+ "setNumber": 19,
+ "sources": {
+  "metatft": {
+   "name": "MetaTFT",
+   "url": "https://www.metatft.com/comps",
+   "patch": "19.1b",
+   "rank": "白金+",
+   "note": "最近 3 天、共 1,877,120 個盤面；評級依 MetaTFT 網頁門檻（平均名次 <4.25 S、<4.5 A、<4.75 B、<5 C）。站位為各英雄最常放的格子。"
+  }
+ },
+ "comps": [
+  {
+   "id": "metatft-430000",
+   "name": "古典樂 瑟雷西",
+   "tier": "S",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 18
+    },
+    {
+     "id": "DA_Jhin19",
+     "star": 2,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_LastWhisper",
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "pos": 16
+    },
+    {
+     "id": "DA_Smeech19",
+     "star": 1,
+     "pos": 26
+    },
+    {
+     "id": "DA_Thresh19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Vladimir19",
+     "star": 1,
+     "items": [
+      "DA_BlueBuff",
+      "DA_Morellonomicon",
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 17
+    }
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Katarina19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19",
+      "DA_Thresh19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19",
+      "DA_Thresh19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.24,
+    "top4": 0.5429,
+    "win": 0.1528,
+    "games": 203743,
+    "playRate": 0.10854
+   }
+  },
+  {
+   "id": "metatft-430003",
+   "name": "迅捷先鋒 雷尼克頓",
+   "tier": "S",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ashe19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_KrakensFury",
+      "DA_RedBuff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Bard19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 8
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 3,
+     "pos": 17
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 7
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_SteraksGage"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 1,
+     "pos": 16
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 1,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Taric19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Jax19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.246,
+    "top4": 0.5649,
+    "win": 0.0682,
+    "games": 13598,
+    "playRate": 0.00724
+   }
+  },
+  {
+   "id": "metatft-430001",
+   "name": "編舞者 阿璃",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_19_Ahri",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "items": [
+      "DA_BlueBuff",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 25
+    },
+    {
+     "id": "DA_Garen19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SteraksGage",
+      "DA_SteraksGage"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Malzahar19",
+     "star": 2,
+     "pos": 26
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "pos": 24
+    }
+   ],
+   "flex": [
+    "DA_DrMundo19",
+    "DA_Nidalee19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Lillia19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Ekko19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Lillia19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.259,
+    "top4": 0.5519,
+    "win": 0.1276,
+    "games": 195007,
+    "playRate": 0.10389
+   }
+  },
+  {
+   "id": "metatft-430008",
+   "name": "迅捷先鋒 凱爾",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Bard19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Kayle19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_JeweledGauntlet",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 0
+    },
+    {
+     "id": "DA_Smeech19",
+     "star": 1,
+     "pos": 20
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Camille19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Galio19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Bard19",
+      "DA_Camille19",
+      "DA_Galio19",
+      "DA_Kayle19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Yorick19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.268,
+    "top4": 0.5506,
+    "win": 0.1044,
+    "games": 33631,
+    "playRate": 0.01792
+   }
+  },
+  {
+   "id": "metatft-430012",
+   "name": "超流行 柯布柯",
+   "tier": "A",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Garen19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Kobuko19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Lulu19",
+     "star": 3,
+     "pos": 24
+    },
+    {
+     "id": "DA_Nidalee19",
+     "star": 1,
+     "pos": 26
+    },
+    {
+     "id": "DA_Seraphine19_Indie",
+     "star": 3,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 9
+    },
+    {
+     "id": "DA_Teemo19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 23
+    },
+    {
+     "id": "DA_Tristana19",
+     "star": 3,
+     "pos": 27
+    },
+    {
+     "id": "DA_Ziggs19",
+     "star": 3,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_JeweledGauntlet",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    }
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "3-6"
+    },
+    {
+     "level": 7,
+     "stage": "4-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-3"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Kobuko19",
+      "DA_Lulu19",
+      "DA_Seraphine19_Indie",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Kobuko19",
+      "DA_Lulu19",
+      "DA_Seraphine19_Indie",
+      "DA_Tristana19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Kobuko19",
+      "DA_Lulu19",
+      "DA_Seraphine19_Indie",
+      "DA_Swain19",
+      "DA_Tristana19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Kobuko19",
+      "DA_Lulu19",
+      "DA_Seraphine19_Indie",
+      "DA_Swain19",
+      "DA_Teemo19",
+      "DA_Tristana19",
+      "DA_Ziggs19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.286,
+    "top4": 0.5309,
+    "win": 0.1823,
+    "games": 88693,
+    "playRate": 0.04725
+   }
+  },
+  {
+   "id": "metatft-430015",
+   "name": "重裝戰士 艾希",
+   "tier": "A",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_GargoyleStoneplate"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Ashe19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Lulu19",
+     "star": 3,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_BlueBuff",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Syndra19",
+     "star": 2,
+     "pos": 14
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 3,
+     "items": [
+      "DA_SunfireCape",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 8
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 1,
+     "pos": 7
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 1,
+     "pos": 16
+    },
+    {
+     "id": "DA_Ziggs19",
+     "star": 2,
+     "pos": 27
+    }
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Taric19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Lulu19",
+      "DA_Taric19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Lulu19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Lulu19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zac19",
+      "DA_Ziggs19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.302,
+    "top4": 0.5575,
+    "win": 0.081,
+    "games": 17761,
+    "playRate": 0.00946
+   }
+  },
+  {
+   "id": "metatft-430002",
+   "name": "重裝戰士 汎",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_SteraksGage",
+      "DA_StrikersFlail"
+     ],
+     "pos": 18
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_HandOfJustice",
+      "DA_SteraksGage"
+     ],
+     "pos": 17
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 9
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "star": 1,
+     "pos": 22
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_KrakensFury",
+      "DA_LastWhisper"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    }
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Samira19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Varus19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Gnar19",
+      "DA_Graves19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Vayne19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.32,
+    "top4": 0.5531,
+    "win": 0.0909,
+    "games": 161674,
+    "playRate": 0.08613
+   }
+  },
+  {
+   "id": "metatft-430005",
+   "name": "炫技射手 汎",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Draven19",
+     "star": 2,
+     "pos": 25
+    },
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "pos": 23
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_GuinsoosRageblade",
+      "DA_VoidStaff"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_KrakensFury"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_ProtectorsVow",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_Vi19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Vayne19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.344,
+    "top4": 0.5454,
+    "win": 0.0968,
+    "games": 41820,
+    "playRate": 0.02228
+   }
+  },
+  {
+   "id": "metatft-430019",
+   "name": "K/DA 莉莉亞",
+   "tier": "A",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_AkaliKDA19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Evelynn19",
+     "star": 2,
+     "pos": 6
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 4
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 3,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_Bloodthirster",
+      "DA_TitansResolve"
+     ],
+     "pos": 0
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 3,
+     "items": [
+      "DA_GiantSlayer",
+      "DA_RabadonsDeathcap",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Seraphine19_Indie",
+    "DA_19_Ahri"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.359,
+    "top4": 0.5294,
+    "win": 0.1329,
+    "games": 3400,
+    "playRate": 0.00181
+   }
+  },
+  {
+   "id": "metatft-430027",
+   "name": "K/DA 古拉格斯",
+   "tier": "A",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_AkaliKDA19",
+     "star": 1,
+     "pos": 9
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Evelynn19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 0
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 4
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 3,
+     "pos": 5
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 3,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Seraphine19_Indie",
+    "DA_19_Ahri"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_AkaliKDA19",
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19",
+      "DA_Seraphine19_Indie"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.364,
+    "top4": 0.5216,
+    "win": 0.1811,
+    "games": 96487,
+    "playRate": 0.0514
+   }
+  },
+  {
+   "id": "metatft-430023",
+   "name": "心鋼之聲 賽特",
+   "tier": "A",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Aphelios19",
+     "star": 1,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_LastWhisper",
+      "DA_RedBuff"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Ezreal19",
+     "star": 2,
+     "pos": 25
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "items": [
+      "DA_Evenshroud",
+      "DA_SunfireCape",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Kayn19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_BrambleVest",
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Sett19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "pos": 2
+    }
+   ],
+   "flex": [
+    "DA_DrMundo19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "4-3"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Elise19",
+      "DA_Ezreal19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Elise19",
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Leona19",
+      "DA_Sett19",
+      "DA_Yone19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Leona19",
+      "DA_Sett19",
+      "DA_Yone19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.373,
+    "top4": 0.5346,
+    "win": 0.0744,
+    "games": 5337,
+    "playRate": 0.00284
+   }
+  },
+  {
+   "id": "metatft-430004",
+   "name": "殺戮者 維爾戈",
+   "tier": "A",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Amumu19",
+     "star": 3,
+     "items": [
+      "DA_BrambleVest",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Briar19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Camille19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Kayn19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Yasuo19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 24
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "pos": 22
+    }
+   ],
+   "flex": [
+    "DA_Garen19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Kayn19",
+      "DA_Olaf19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Amumu19",
+      "DA_Briar19",
+      "DA_Camille19",
+      "DA_Kayn19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Amumu19",
+      "DA_Briar19",
+      "DA_Camille19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Amumu19",
+      "DA_Briar19",
+      "DA_Camille19",
+      "DA_Kayn19",
+      "DA_Viego19",
+      "DA_Yasuo19",
+      "DA_Yone19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.402,
+    "top4": 0.5173,
+    "win": 0.108,
+    "games": 38849,
+    "playRate": 0.0207
+   }
+  },
+  {
+   "id": "metatft-430037",
+   "name": "叛徒 姬亞娜",
+   "tier": "A",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_Evenshroud",
+      "DA_SunfireCape"
+     ],
+     "pos": 5
+    },
+    {
+     "id": "DA_Evelynn19",
+     "star": 3,
+     "items": [
+      "DA_NashorsTooth",
+      "DA_RabadonsDeathcap",
+      "DA_StrikersFlail"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 3,
+     "items": [
+      "DA_Evenshroud",
+      "DA_IonicSpark",
+      "DA_SunfireCape"
+     ],
+     "pos": 1
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "pos": 7
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Qiyana19",
+     "star": 3,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_HandOfJustice",
+      "DA_HandOfJustice"
+     ],
+     "pos": 0
+    }
+   ],
+   "flex": [
+    "DA_Aurora19",
+    "DA_Akali_TrueDamage19",
+    "DA_Samira19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Graves19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.402,
+    "top4": 0.5241,
+    "win": 0.1143,
+    "games": 51330,
+    "playRate": 0.02735
+   }
+  },
+  {
+   "id": "metatft-430007",
+   "name": "爵士樂 吉茵珂絲",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Jinx19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 25
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Smeech19",
+     "star": 1,
+     "pos": 26
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    }
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Yunara19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Sett19",
+      "DA_Yunara19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Galio19",
+      "DA_Lucian19",
+      "DA_Yunara19",
+      "DA_Ziggs19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Elise19",
+      "DA_Galio19",
+      "DA_Jinx19",
+      "DA_Lucian19",
+      "DA_Yuumi19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.432,
+    "top4": 0.5161,
+    "win": 0.0983,
+    "games": 121429,
+    "playRate": 0.06469
+   }
+  },
+  {
+   "id": "metatft-430044",
+   "name": "叛徒 歐羅拉",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alistar19",
+     "star": 2,
+     "items": [
+      "DA_ProtectorsVow",
+      "DA_ProtectorsVow",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 1
+    },
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "items": [
+      "DA_RedBuff",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Bard19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_IonicSpark",
+      "DA_JeweledGauntlet"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_BlueBuff",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 25
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "pos": 14
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_Rell19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alistar19",
+      "DA_Aurora19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Locke19",
+      "DA_Mel19",
+      "DA_Swain19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.44,
+    "top4": 0.5288,
+    "win": 0.1073,
+    "games": 37320,
+    "playRate": 0.01988
+   }
+  },
+  {
+   "id": "metatft-430024",
+   "name": "編舞者 阿璃 梅爾",
+   "tier": "A",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_19_Ahri",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_Mosher19_Emblem",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Garen19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SteraksGage",
+      "DA_SteraksGage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_Manager19_Emblem",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Smeech19",
+     "star": 1,
+     "pos": 20
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 2,
+     "pos": 14
+    }
+   ],
+   "flex": [
+    "DA_DrMundo19",
+    "DA_Nidalee19",
+    "DA_Bard19",
+    "DA_Rell19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_19_Ahri",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Mel19",
+      "DA_Swain19",
+      "DA_Viego19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.496,
+    "top4": 0.4862,
+    "win": 0.1583,
+    "games": 74329,
+    "playRate": 0.0396
+   }
+  },
+  {
+   "id": "metatft-430011",
+   "name": "不世之才 馬爾札哈",
+   "tier": "B",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_RabadonsDeathcap",
+      "DA_VoidStaff"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Amumu19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "TFT_Emblem_CHANGEME"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 18
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Lux19",
+     "star": 2,
+     "pos": 25
+    },
+    {
+     "id": "DA_Malzahar19",
+     "star": 3,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 2,
+     "pos": 24
+    }
+   ],
+   "flex": [
+    "DA_Leona19",
+    "DA_BaronNashor19",
+    "DA_DrMundo19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Amumu19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.503,
+    "top4": 0.4951,
+    "win": 0.1164,
+    "games": 37303,
+    "playRate": 0.01987
+   }
+  },
+  {
+   "id": "metatft-430026",
+   "name": "炫技射手 達瑞文",
+   "tier": "B",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Draven19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 3,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_LastWhisper",
+      "DA_RedBuff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19",
+    "DA_Illaoi19",
+    "DA_Vayne19",
+    "DA_Amumu19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-2"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Kaisa19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Olaf19",
+      "DA_Yorick19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.549,
+    "top4": 0.4929,
+    "win": 0.1298,
+    "games": 15189,
+    "playRate": 0.00809
+   }
+  },
+  {
+   "id": "metatft-430013",
+   "name": "重裝戰士 歐拉夫",
+   "tier": "B",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 1,
+     "pos": 16
+    },
+    {
+     "id": "DA_Karthus19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 3,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_KrakensFury"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 3,
+     "items": [
+      "DA_Evenshroud",
+      "DA_SpiritVisage",
+      "DA_SunfireCape"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 1,
+     "items": [
+      "DA_Evenshroud",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_Vi19",
+    "DA_Gragas19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gragas19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.581,
+    "top4": 0.4935,
+    "win": 0.0476,
+    "games": 4539,
+    "playRate": 0.00242
+   }
+  },
+  {
+   "id": "metatft-430010",
+   "name": "保鑣 賈克斯",
+   "tier": "B",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Garen19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 3,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SpearOfShojin",
+      "DA_TitansResolve"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 3
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 2,
+     "pos": 6
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 1
+    },
+    {
+     "id": "DA_RenataGlasc19",
+     "star": 3,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_BlueBuff",
+      "DA_HextechGunblade"
+     ],
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Seraphine19_Indie",
+    "DA_Tibbers19",
+    "DA_Vi19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Jax19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Jax19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.594,
+    "top4": 0.4822,
+    "win": 0.1213,
+    "games": 37977,
+    "playRate": 0.02023
+   }
+  },
+  {
+   "id": "metatft-430009",
+   "name": "海灘流行樂 札克",
+   "tier": "B",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_SteraksGage"
+     ],
+     "pos": 16
+    },
+    {
+     "id": "DA_Illaoi19",
+     "star": 2,
+     "pos": 11
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "pos": 14
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 2,
+     "pos": 8
+    },
+    {
+     "id": "DA_Taliyah19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_Oceansong19_Emblem",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zoe19",
+     "star": 2,
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Syndra19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Illaoi19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Illaoi19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zac19",
+      "DA_Zoe19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.606,
+    "top4": 0.4884,
+    "win": 0.0823,
+    "games": 47862,
+    "playRate": 0.0255
+   }
+  },
+  {
+   "id": "metatft-430035",
+   "name": "保鑣 凱能",
+   "tier": "B",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SpearOfShojin",
+      "DA_TitansResolve"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 3,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_JeweledGauntlet",
+      "DA_StrikersFlail"
+     ],
+     "pos": 0
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_SpiritVisage"
+     ],
+     "pos": 1
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 2,
+     "pos": 19
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Senna19",
+     "star": 2,
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Yasuo19",
+    "DA_Qiyana19",
+    "DA_Akali_TrueDamage19",
+    "DA_Vi19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-3"
+    },
+    {
+     "level": 9,
+     "stage": "6-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Jax19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Nasus19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ekko19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Senna19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.618,
+    "top4": 0.4701,
+    "win": 0.1052,
+    "games": 2910,
+    "playRate": 0.00155
+   }
+  },
+  {
+   "id": "metatft-430032",
+   "name": "IllBeats 達瑞文",
+   "tier": "B",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Draven19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Illaoi19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_IllBeats19_Emblem",
+      "DA_LastWhisper"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_GiantSlayer",
+      "DA_GuinsoosRageblade",
+      "DA_KrakensFury"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "pos": 25
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19",
+    "DA_Samira19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Illaoi19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Illaoi19",
+      "DA_Kaisa19",
+      "DA_Olaf19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Illaoi19",
+      "DA_Kaisa19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Vayne19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.623,
+    "top4": 0.4752,
+    "win": 0.1333,
+    "games": 8800,
+    "playRate": 0.00469
+   }
+  },
+  {
+   "id": "metatft-430025",
+   "name": "殺五社 凱爾",
+   "tier": "B",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Karthus19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_Kayle19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RedBuff",
+      "DA_VoidStaff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_JeweledGauntlet",
+      "DA_Pentakill19_Emblem"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_Mordekaiser19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_EdgeOfNight",
+      "DA_GuinsoosRageblade"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 2,
+     "pos": 15
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_Frontman19_Emblem",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Garen19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Kayle19",
+      "DA_Mordekaiser19",
+      "DA_Olaf19",
+      "DA_Viego19",
+      "DA_Yorick19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.629,
+    "top4": 0.4761,
+    "win": 0.0845,
+    "games": 32362,
+    "playRate": 0.01724
+   }
+  },
+  {
+   "id": "metatft-430016",
+   "name": "Ionic Spark 伊莉絲",
+   "tier": "B",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Elise19",
+     "star": 3,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_Bloodthirster",
+      "DA_TitansResolve"
+     ],
+     "pos": 6
+    },
+    {
+     "id": "DA_Gwen19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_StrikersFlail",
+      "DA_VoidStaff"
+     ],
+     "pos": 12
+    },
+    {
+     "id": "DA_Jinx19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_DragonsClaw",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 5
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 0
+    },
+    {
+     "id": "DA_Tibbers19",
+     "star": 2,
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Nunu19",
+    "DA_Sett19",
+    "DA_Lux19",
+    "DA_Yunara19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "4-3"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Sett19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Tibbers19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Swain19",
+      "DA_Tibbers19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Jinx19",
+      "DA_Lux19",
+      "DA_Tibbers19",
+      "DA_Yunara19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.636,
+    "top4": 0.4763,
+    "win": 0.0534,
+    "games": 2303,
+    "playRate": 0.00123
+   }
+  },
+  {
+   "id": "metatft-430028",
+   "name": "Ionic Spark 吉茵珂絲",
+   "tier": "B",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Elise19",
+     "star": 2,
+     "pos": 17
+    },
+    {
+     "id": "DA_Gwen19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 9
+    },
+    {
+     "id": "DA_Jinx19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_MissFortune19",
+     "star": 1,
+     "pos": 23
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Tibbers19",
+     "star": 2,
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_Briar19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Sett19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Swain19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Jinx19",
+      "DA_Lux19",
+      "DA_Tibbers19",
+      "DA_Yunara19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.658,
+    "top4": 0.4576,
+    "win": 0.1111,
+    "games": 46292,
+    "playRate": 0.02466
+   }
+  },
+  {
+   "id": "metatft-430017",
+   "name": "Ionic Spark 安妮",
+   "tier": "B",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 3,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Elise19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Gwen19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 9
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Lux19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_SteadfastHeart"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_Tibbers19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Swain19",
+    "DA_Mel19",
+    "DA_Jinx19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-2"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Swain19",
+      "DA_Tibbers19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Tibbers19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Elise19",
+      "DA_KSante19",
+      "DA_Lux19",
+      "DA_Shyvana19",
+      "DA_Tibbers19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Aurora19",
+      "DA_Elise19",
+      "DA_Gwen19",
+      "DA_Lux19",
+      "DA_Shyvana19",
+      "DA_Tibbers19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.676,
+    "top4": 0.4723,
+    "win": 0.0381,
+    "games": 6488,
+    "playRate": 0.00346
+   }
+  },
+  {
+   "id": "metatft-430053",
+   "name": "迅捷先鋒 婕莉",
+   "tier": "B",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Bard19",
+     "star": 2,
+     "items": [
+      "DA_TacticiansCrown"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_Juggernaut19_Emblem",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 1,
+     "pos": 0
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 2,
+     "pos": 7
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Nunu19",
+     "star": 2,
+     "pos": 13
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Zeri19",
+     "star": 2,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_Mosher19_Emblem",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Smeech19",
+    "DA_Rell19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-1"
+    },
+    {
+     "level": 10,
+     "stage": "6-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Bard19",
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.689,
+    "top4": 0.4495,
+    "win": 0.1852,
+    "games": 166546,
+    "playRate": 0.08872
+   }
+  },
+  {
+   "id": "metatft-430014",
+   "name": "搖滾樂 汎",
+   "tier": "B",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Camille19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_HandOfJustice",
+      "DA_IonicSpark"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "items": [
+      "DA_Deathblade",
+      "DA_EdgeOfNight",
+      "DA_HandOfJustice"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Varus19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_KrakensFury",
+      "DA_Swiftstriker19_Emblem"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_Frontman19_Emblem",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Camille19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Varus19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Varus19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Varus19",
+      "DA_Vayne19",
+      "DA_Yorick19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.719,
+    "top4": 0.456,
+    "win": 0.0622,
+    "games": 15355,
+    "playRate": 0.00818
+   }
+  },
+  {
+   "id": "metatft-430034",
+   "name": "重裝戰士 札克",
+   "tier": "B",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_Juggernaut19_Emblem",
+      "DA_Swiftstriker19_Emblem"
+     ],
+     "pos": 16
+    },
+    {
+     "id": "DA_Kayle19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_RedBuff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "pos": 17
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 9
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_Evenshroud",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 2
+    }
+   ],
+   "flex": [
+    "DA_Zeri19",
+    "DA_Ashe19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Graves19",
+      "DA_Kayle19",
+      "DA_Locke19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.724,
+    "top4": 0.4699,
+    "win": 0.0721,
+    "games": 8806,
+    "playRate": 0.00469
+   }
+  },
+  {
+   "id": "metatft-430033",
+   "name": "叛徒 葛雷夫",
+   "tier": "C",
+   "style": "標準營運",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_NashorsTooth",
+      "DA_RabadonsDeathcap"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Evelynn19",
+     "star": 2,
+     "pos": 14
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_SteraksGage",
+      "DA_StrikersFlail"
+     ],
+     "pos": 8
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_GiantSlayer",
+      "DA_HandOfJustice"
+     ],
+     "pos": 16
+    },
+    {
+     "id": "DA_Samira19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 17
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 1,
+     "pos": 10
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_Evenshroud",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Qiyana19",
+    "DA_Ekko19",
+    "DA_Gragas19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-3"
+    },
+    {
+     "level": 9,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Graves19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.755,
+    "top4": 0.4563,
+    "win": 0.102,
+    "games": 12026,
+    "playRate": 0.00641
+   }
+  },
+  {
+   "id": "metatft-430039",
+   "name": "炫技射手 汎 銳兒",
+   "tier": "C",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "pos": 20
+    },
+    {
+     "id": "DA_Rell19",
+     "star": 1,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Samira19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Smeech19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_KrakensFury",
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Vladimir19",
+     "star": 1,
+     "items": [
+      "DA_AdaptiveHelm",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 17
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "pos": 2
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Samira19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Samira19",
+      "DA_Swain19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Camille19",
+      "DA_Galio19",
+      "DA_Olaf19",
+      "DA_Samira19",
+      "DA_Swain19",
+      "DA_Varus19",
+      "DA_Vayne19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.756,
+    "top4": 0.4362,
+    "win": 0.1341,
+    "games": 24337,
+    "playRate": 0.01297
+   }
+  },
+  {
+   "id": "metatft-430020",
+   "name": "炫技射手 達瑞文 布郎姆",
+   "tier": "C",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 3,
+     "items": [
+      "DA_DragonsClaw",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Draven19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Gnar19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 3,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_HandOfJustice",
+      "DA_IllBeats19_Emblem"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 1,
+     "pos": 19
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19",
+    "DA_Garen19",
+    "DA_Vayne19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Kayn19",
+      "DA_Olaf19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Kaisa19",
+      "DA_Viego19",
+      "DA_Yone19",
+      "DA_Yorick19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.768,
+    "top4": 0.4419,
+    "win": 0.1222,
+    "games": 9794,
+    "playRate": 0.00522
+   }
+  },
+  {
+   "id": "metatft-430022",
+   "name": "古風 剎雅",
+   "tier": "C",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "pos": 25
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Janna19",
+     "star": 1,
+     "items": [
+      "DA_BlueBuff",
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_Morellonomicon"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_LeeSin19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_EdgeOfNight",
+      "DA_SteraksGage"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_MissFortune19",
+     "star": 1,
+     "pos": 21
+    },
+    {
+     "id": "DA_Wukong19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Xayah19",
+     "star": 2,
+     "items": [
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Rell19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Kayn19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19",
+      "DA_Xayah19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Janna19",
+      "DA_KSante19",
+      "DA_LeeSin19",
+      "DA_Leona19",
+      "DA_Wukong19",
+      "DA_Xayah19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.776,
+    "top4": 0.4311,
+    "win": 0.1352,
+    "games": 37111,
+    "playRate": 0.01977
+   }
+  },
+  {
+   "id": "metatft-430021",
+   "name": "爵士樂 巴德",
+   "tier": "C",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Amumu19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Bard19",
+     "star": 3,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 16
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 2,
+     "pos": 18
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 15
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 1,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_SpiritVisage"
+     ],
+     "pos": 17
+    }
+   ],
+   "flex": [
+    "DA_Rell19",
+    "DA_Vi19",
+    "DA_Lucian19",
+    "DA_Zeri19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-2"
+    },
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Amumu19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Amumu19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Amumu19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Mel19",
+      "DA_Swain19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.796,
+    "top4": 0.4468,
+    "win": 0.1071,
+    "games": 11743,
+    "playRate": 0.00626
+   }
+  },
+  {
+   "id": "metatft-430042",
+   "name": "K/DA 阿璃",
+   "tier": "C",
+   "style": "標準營運",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_19_Ahri",
+     "star": 2,
+     "items": [
+      "DA_GiantSlayer",
+      "DA_RabadonsDeathcap",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_AkaliKDA19",
+     "star": 1,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_InfinityEdge",
+      "DA_StrikersFlail"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_Evelynn19",
+     "star": 2,
+     "items": [
+      "DA_NashorsTooth",
+      "DA_RabadonsDeathcap",
+      "DA_StrikersFlail"
+     ],
+     "pos": 1
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SteadfastHeart"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 2,
+     "pos": 22
+    }
+   ],
+   "flex": [
+    "DA_Garen19",
+    "DA_Ekko19",
+    "DA_DrMundo19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-3"
+    },
+    {
+     "level": 7,
+     "stage": "4-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    },
+    {
+     "level": 9,
+     "stage": "6-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Lillia19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Lillia19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_AkaliKDA19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Neeko19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.801,
+    "top4": 0.4385,
+    "win": 0.1084,
+    "games": 8948,
+    "playRate": 0.00477
+   }
+  },
+  {
+   "id": "metatft-430018",
+   "name": "海灘流行樂 雷尼克頓",
+   "tier": "C",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ashe19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 16
+    },
+    {
+     "id": "DA_Illaoi19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 8
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 7
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 1,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zoe19",
+     "star": 2,
+     "pos": 22
+    }
+   ],
+   "flex": [
+    "DA_Graves19",
+    "DA_Syndra19",
+    "DA_Taliyah19",
+    "DA_Shyvana19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Sett19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Galio19",
+      "DA_Illaoi19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Galio19",
+      "DA_Illaoi19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.823,
+    "top4": 0.4414,
+    "win": 0.0397,
+    "games": 4332,
+    "playRate": 0.00231
+   }
+  },
+  {
+   "id": "metatft-430006",
+   "name": "重裝戰士 卡爾瑟斯",
+   "tier": "C",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 1,
+     "pos": 16
+    },
+    {
+     "id": "DA_Karthus19",
+     "star": 3,
+     "items": [
+      "DA_BlueBuff",
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 0
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 1,
+     "pos": 4
+    }
+   ],
+   "flex": [
+    "DA_Seraphine19_Indie",
+    "DA_Gragas19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "5-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Gragas19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Seraphine19_Indie",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.828,
+    "top4": 0.4448,
+    "win": 0.0794,
+    "games": 3098,
+    "playRate": 0.00165
+   }
+  },
+  {
+   "id": "metatft-430031",
+   "name": "K/DA 達瑞文",
+   "tier": "C",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Draven19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Gragas19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Kaisa19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_GuinsoosRageblade",
+      "DA_LastWhisper"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "items": [
+      "DA_Crownguard",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Samira19",
+     "star": 2,
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_TwistedFate19",
+    "DA_Vayne19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-2"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Draven19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Lillia19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Lillia19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Samira19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.887,
+    "top4": 0.4244,
+    "win": 0.1114,
+    "games": 7700,
+    "playRate": 0.0041
+   }
+  },
+  {
+   "id": "metatft-430040",
+   "name": "古風 剎雅 悟空",
+   "tier": "C",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Janna19",
+     "star": 1,
+     "items": [
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Jinx19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_LeeSin19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_SteraksGage"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_MissFortune19",
+     "star": 1,
+     "pos": 21
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Wukong19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_Heavenscale19_HeavenlyPrayer"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Xayah19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_Heavenscale19_HeavenlyPrayer",
+      "DA_InfinityEdge"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Rell19",
+    "DA_Ekko19",
+    "DA_Nunu19",
+    "DA_Senna19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Katarina19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Kennen19",
+      "DA_Qiyana19",
+      "DA_Xayah19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Amumu19",
+      "DA_Jinx19",
+      "DA_Lucian19",
+      "DA_Senna19",
+      "DA_Xayah19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.956,
+    "top4": 0.4067,
+    "win": 0.1041,
+    "games": 13805,
+    "playRate": 0.00735
+   }
+  },
+  {
+   "id": "metatft-430043",
+   "name": "殺戮者 犽凝",
+   "tier": "C",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Briar19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Katarina19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Kayn19",
+     "star": 2,
+     "pos": 0
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Viego19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Yasuo19",
+     "star": 2,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_GiantSlayer",
+      "DA_TitansResolve"
+     ],
+     "pos": 20
+    }
+   ],
+   "flex": [
+    "DA_Garen19",
+    "DA_Aphelios19",
+    "DA_Leona19",
+    "DA_Camille19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Briar19",
+      "DA_Camille19",
+      "DA_Katarina19",
+      "DA_Kayn19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Camille19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Sett19",
+      "DA_Viego19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Ezreal19",
+      "DA_Gragas19",
+      "DA_Kayn19",
+      "DA_Olaf19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Amumu19",
+      "DA_Briar19",
+      "DA_Camille19",
+      "DA_Kayn19",
+      "DA_Viego19",
+      "DA_Yasuo19",
+      "DA_Yone19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.959,
+    "top4": 0.4305,
+    "win": 0.048,
+    "games": 3106,
+    "playRate": 0.00165
+   }
+  },
+  {
+   "id": "metatft-430029",
+   "name": "海灘流行樂 葛雷夫",
+   "tier": "C",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Aurora19",
+     "star": 2,
+     "items": [
+      "DA_BlueBuff",
+      "DA_Morellonomicon",
+      "DA_RabadonsDeathcap"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 2,
+     "items": [
+      "DA_Deathblade",
+      "DA_LastWhisper",
+      "DA_SteraksGage"
+     ],
+     "pos": 16
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 2,
+     "pos": 8
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_Taliyah19",
+     "star": 1,
+     "pos": 22
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_Frontman19_Emblem",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zoe19",
+     "star": 2,
+     "pos": 14
+    }
+   ],
+   "flex": [
+    "DA_Taric19",
+    "DA_Pyke19",
+    "DA_Syndra19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-6"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Graves19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zac19",
+      "DA_Zoe19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 4.967,
+    "top4": 0.4089,
+    "win": 0.0601,
+    "games": 4576,
+    "playRate": 0.00244
+   }
+  },
+  {
+   "id": "metatft-430036",
+   "name": "搖滾樂 汎 斯溫",
+   "tier": "D",
+   "style": "標準營運",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Camille19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Locke19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_HandOfJustice",
+      "DA_JeweledGauntlet"
+     ],
+     "pos": 2
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Pyke19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_Evenshroud",
+      "DA_GargoyleStoneplate"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "star": 1,
+     "pos": 22
+    },
+    {
+     "id": "DA_Varus19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Vayne19",
+     "star": 2,
+     "items": [
+      "DA_Deathblade",
+      "DA_GiantSlayer",
+      "DA_GuinsoosRageblade"
+     ],
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Samira19",
+    "DA_Nunu19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-3"
+    },
+    {
+     "level": 9,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Camille19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Camille19",
+      "DA_Kayn19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Varus19",
+      "DA_Vayne19",
+      "DA_Viego19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.054,
+    "top4": 0.3977,
+    "win": 0.0562,
+    "games": 7525,
+    "playRate": 0.00401
+   }
+  },
+  {
+   "id": "metatft-430047",
+   "name": "True Damage 犽宿",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Akali_TrueDamage19",
+     "star": 1,
+     "items": [
+      "DA_EdgeOfNight",
+      "DA_JeweledGauntlet",
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "pos": 3
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 2,
+     "pos": 6
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_MissFortune19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Senna19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Yasuo19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_Deathblade",
+      "DA_EdgeOfNight"
+     ],
+     "pos": 0
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_TitansResolve",
+      "DA_TrueDamage19_Emblem"
+     ],
+     "pos": 2
+    }
+   ],
+   "flex": [
+    "DA_Qiyana19",
+    "DA_Yorick19",
+    "DA_Pyke19",
+    "DA_KSante19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ekko19",
+      "DA_Kennen19",
+      "DA_Qiyana19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Jax19",
+      "DA_Kennen19",
+      "DA_Qiyana19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ekko19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Kennen19",
+      "DA_Qiyana19",
+      "DA_Senna19",
+      "DA_Yasuo19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.062,
+    "top4": 0.3867,
+    "win": 0.1079,
+    "games": 11346,
+    "playRate": 0.00604
+   }
+  },
+  {
+   "id": "metatft-430030",
+   "name": "心鋼之聲 伊澤瑞爾",
+   "tier": "D",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ezreal19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Jhin19",
+     "star": 1,
+     "pos": 27
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_Evenshroud",
+      "DA_GargoyleStoneplate"
+     ],
+     "pos": 18
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_InfinityEdge",
+      "DA_RedBuff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Sett19",
+     "star": 2,
+     "pos": 17
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 1,
+     "pos": 26
+    }
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-3"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Jhin19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_Sett19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.185,
+    "top4": 0.378,
+    "win": 0.0407,
+    "games": 7736,
+    "playRate": 0.00412
+   }
+  },
+  {
+   "id": "metatft-430054",
+   "name": "R&B 梅爾",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Bard19",
+     "star": 1,
+     "pos": 23
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Rell19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 1,
+     "pos": 0
+    },
+    {
+     "id": "DA_Zeri19",
+     "star": 1,
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Smeech19",
+    "DA_Nunu19",
+    "DA_Sona19",
+    "DA_Vladimir19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-1"
+    },
+    {
+     "level": 10,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Illaoi19",
+      "DA_Kayn19",
+      "DA_Sett19",
+      "DA_Varus19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Briar19",
+      "DA_Galio19",
+      "DA_Illaoi19",
+      "DA_Jax19",
+      "DA_Lillia19",
+      "DA_RenataGlasc19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Ekko19",
+      "DA_Katarina19",
+      "DA_Lux19",
+      "DA_Renekton19",
+      "DA_Swain19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.189,
+    "top4": 0.3518,
+    "win": 0.1341,
+    "games": 10291,
+    "playRate": 0.00548
+   }
+  },
+  {
+   "id": "metatft-430052",
+   "name": "True Damage 姍娜",
+   "tier": "D",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Akali_TrueDamage19",
+     "star": 1,
+     "pos": 25
+    },
+    {
+     "id": "DA_Amumu19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "items": [
+      "DA_Evenshroud",
+      "DA_SunfireCape",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Senna19",
+     "star": 3,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Xayah19",
+     "star": 2,
+     "pos": 26
+    },
+    {
+     "id": "DA_Yasuo19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_SteraksGage"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "pos": 23
+    }
+   ],
+   "flex": [
+    "DA_Qiyana19",
+    "DA_MissFortune19",
+    "DA_Braum19",
+    "DA_Leona19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Qiyana19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Qiyana19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Amumu19",
+      "DA_Ekko19",
+      "DA_Kennen19",
+      "DA_Qiyana19",
+      "DA_Senna19",
+      "DA_Xayah19",
+      "DA_Yasuo19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.225,
+    "top4": 0.3651,
+    "win": 0.0838,
+    "games": 12331,
+    "playRate": 0.00657
+   }
+  },
+  {
+   "id": "metatft-430046",
+   "name": "迅捷先鋒 艾希",
+   "tier": "D",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ashe19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_GuinsoosRageblade",
+      "DA_KrakensFury"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Bard19",
+     "star": 2,
+     "pos": 22
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 7
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_SpearOfShojin",
+      "DA_TitansResolve"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 3,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_SpiritVisage"
+     ],
+     "pos": 8
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 16
+    }
+   ],
+   "flex": [
+    "DA_Zac19",
+    "DA_Illaoi19",
+    "DA_Vi19",
+    "DA_Braum19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-2"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ashe19",
+      "DA_Jax19",
+      "DA_Renekton19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Illaoi19",
+      "DA_Jax19",
+      "DA_Renekton19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.241,
+    "top4": 0.3586,
+    "win": 0.0526,
+    "games": 2529,
+    "playRate": 0.00135
+   }
+  },
+  {
+   "id": "metatft-430058",
+   "name": "保鑣 賈克斯 婕莉",
+   "tier": "D",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "pos": 4
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 3,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SpearOfShojin",
+      "DA_TitansResolve"
+     ],
+     "pos": 7
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Kennen19",
+     "star": 2,
+     "pos": 6
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_IonicSpark",
+      "DA_SpiritVisage",
+      "DA_SunfireCape"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Lillia19",
+     "star": 2
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Zeri19",
+     "star": 1,
+     "items": [
+      "DA_LastWhisper",
+      "DA_RedBuff",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Bard19",
+    "DA_Seraphine19_Indie",
+    "DA_Locke19",
+    "DA_Tibbers19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-2"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Jax19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Jax19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Seraphine19_Indie"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Leona19",
+      "DA_Lillia19",
+      "DA_Nasus19",
+      "DA_Seraphine19_Indie"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.255,
+    "top4": 0.3604,
+    "win": 0.1201,
+    "games": 3521,
+    "playRate": 0.00188
+   }
+  },
+  {
+   "id": "metatft-430048",
+   "name": "心鋼之聲 亞菲利歐",
+   "tier": "D",
+   "style": "速 8",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "items": [
+      "DA_AdaptiveHelm",
+      "DA_BlueBuff",
+      "DA_Morellonomicon"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Aphelios19",
+     "star": 1,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Ezreal19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Kayn19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_SteadfastHeart"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Sett19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 2,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_TitansResolve"
+     ],
+     "pos": 20
+    }
+   ],
+   "flex": [
+    "DA_DrMundo19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Elise19",
+      "DA_Ezreal19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.255,
+    "top4": 0.3515,
+    "win": 0.0494,
+    "games": 20039,
+    "playRate": 0.01068
+   }
+  },
+  {
+   "id": "metatft-430050",
+   "name": "重裝戰士 札克 塔莉雅",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 8
+    },
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "pos": 17
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Taliyah19",
+     "star": 1,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_Morellonomicon",
+      "DA_VoidStaff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 1,
+     "pos": 9
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_BlueBuff",
+      "DA_HextechGunblade"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_Evenshroud",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    }
+   ],
+   "flex": [
+    "DA_Syndra19",
+    "DA_Renekton19",
+    "DA_Zoe19",
+    "DA_Garen19"
+   ],
+   "levelling": [
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_19_Ahri",
+      "DA_Alistar19",
+      "DA_Ekko19",
+      "DA_Garen19",
+      "DA_Malzahar19",
+      "DA_Syndra19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.298,
+    "top4": 0.3688,
+    "win": 0.0676,
+    "games": 5385,
+    "playRate": 0.00287
+   }
+  },
+  {
+   "id": "metatft-430049",
+   "name": "不世之才 亞盧妮",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_Morellonomicon",
+      "DA_RabadonsDeathcap"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_BaronNashor19",
+     "star": 1,
+     "pos": 17
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_GargoyleStoneplate"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 2,
+     "items": [
+      "DA_BrambleVest",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Lux19",
+     "star": 2,
+     "pos": 25
+    },
+    {
+     "id": "DA_Malzahar19",
+     "star": 2,
+     "items": [
+      "DA_GiantSlayer",
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 2,
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_KSante19",
+    "DA_Rell19",
+    "DA_Garen19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Elise19",
+      "DA_Malzahar19",
+      "DA_Neeko19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Gragas19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Renekton19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Neeko19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.329,
+    "top4": 0.341,
+    "win": 0.0953,
+    "games": 6288,
+    "playRate": 0.00335
+   }
+  },
+  {
+   "id": "metatft-430038",
+   "name": "心鋼之聲 慨影",
+   "tier": "D",
+   "style": "5 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Elise19",
+     "star": 3,
+     "items": [
+      "DA_Mosher19_Emblem"
+     ],
+     "pos": 20
+    },
+    {
+     "id": "DA_KSante19",
+     "star": 2,
+     "pos": 19
+    },
+    {
+     "id": "DA_Katarina19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_Heartsteel19_Emblem",
+      "DA_JeweledGauntlet"
+     ],
+     "pos": 14
+    },
+    {
+     "id": "DA_Kayn19",
+     "star": 3,
+     "items": [
+      "DA_HandOfJustice",
+      "DA_InfinityEdge",
+      "DA_SteraksGage"
+     ],
+     "pos": 0
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "pos": 18
+    },
+    {
+     "id": "DA_Sett19",
+     "star": 3,
+     "items": [
+      "DA_Crownguard",
+      "DA_Evenshroud",
+      "DA_SunfireCape"
+     ],
+     "pos": 7
+    },
+    {
+     "id": "DA_Yasuo19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Yone19",
+     "star": 1,
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Briar19",
+    "DA_Camille19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-3"
+    },
+    {
+     "level": 5,
+     "stage": "3-2"
+    },
+    {
+     "level": 6,
+     "stage": "4-1"
+    },
+    {
+     "level": 7,
+     "stage": "4-5"
+    },
+    {
+     "level": 8,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Elise19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Elise19",
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Elise19",
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Nasus19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Kayn19",
+      "DA_Nasus19",
+      "DA_Sett19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.386,
+    "top4": 0.3446,
+    "win": 0.022,
+    "games": 2095,
+    "playRate": 0.00112
+   }
+  },
+  {
+   "id": "metatft-430055",
+   "name": "IllBeats 悠咪",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Braum19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Galio19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Illaoi19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 2,
+     "pos": 21
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 1,
+     "pos": 23
+    },
+    {
+     "id": "DA_Nunu19",
+     "star": 1,
+     "pos": 13
+    },
+    {
+     "id": "DA_Rell19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_ArchangelsStaff",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Leona19",
+    "DA_KSante19",
+    "DA_DrMundo19",
+    "DA_Smeech19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Illaoi19",
+      "DA_Kayn19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Elise19",
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Ezreal19",
+      "DA_Illaoi19",
+      "DA_Jhin19",
+      "DA_Lucian19",
+      "DA_Olaf19",
+      "DA_Varus19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.486,
+    "top4": 0.3058,
+    "win": 0.0915,
+    "games": 3650,
+    "playRate": 0.00194
+   }
+  },
+  {
+   "id": "metatft-430051",
+   "name": "不世之才 拉克絲",
+   "tier": "D",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Alune19",
+     "star": 1,
+     "pos": 23
+    },
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Ekko19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Lux19",
+     "star": 3,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_RabadonsDeathcap",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Malzahar19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_HextechGunblade",
+      "DA_JeweledGauntlet"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Neeko19",
+     "star": 2,
+     "pos": 27
+    },
+    {
+     "id": "DA_Shyvana19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 1
+    }
+   ],
+   "flex": [
+    "DA_Elise19",
+    "DA_Tibbers19",
+    "DA_Gwen19",
+    "DA_Jinx19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-6"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    },
+    {
+     "level": 9,
+     "stage": "6-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Sett19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Briar19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Yunara19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Ekko19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Swain19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Alune19",
+      "DA_Annie19",
+      "DA_Ekko19",
+      "DA_Elise19",
+      "DA_Lux19",
+      "DA_Malzahar19",
+      "DA_Swain19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.515,
+    "top4": 0.3305,
+    "win": 0.0385,
+    "games": 1894,
+    "playRate": 0.00101
+   }
+  },
+  {
+   "id": "metatft-430060",
+   "name": "金曲製造機 姍娜",
+   "tier": "D",
+   "style": "7 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Amumu19",
+     "star": 2,
+     "pos": 3
+    },
+    {
+     "id": "DA_Jinx19",
+     "star": 1,
+     "pos": 22
+    },
+    {
+     "id": "DA_Lucian19",
+     "star": 2,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_RedBuff",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 26
+    },
+    {
+     "id": "DA_Senna19",
+     "star": 3,
+     "items": [
+      "DA_Deathblade",
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Xayah19",
+     "star": 1,
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Galio19",
+    "DA_KSante19",
+    "DA_Ekko19",
+    "DA_Kennen19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Kennen19",
+      "DA_Lucian19",
+      "DA_Qiyana19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Kennen19",
+      "DA_Lucian19",
+      "DA_Olaf19",
+      "DA_Senna19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ekko19",
+      "DA_Galio19",
+      "DA_Kennen19",
+      "DA_Lucian19",
+      "DA_Senna19",
+      "DA_Sett19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Braum19",
+      "DA_Ekko19",
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Illaoi19",
+      "DA_Lucian19",
+      "DA_Senna19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.584,
+    "top4": 0.2971,
+    "win": 0.054,
+    "games": 3261,
+    "playRate": 0.00174
+   }
+  },
+  {
+   "id": "metatft-430056",
+   "name": "重裝戰士 約瑞科",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "pos": 1
+    },
+    {
+     "id": "DA_Jax19",
+     "star": 1,
+     "pos": 6
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_MissFortune19",
+     "star": 1,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Rell19",
+     "star": 1,
+     "pos": 5
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "star": 1,
+     "pos": 26
+    },
+    {
+     "id": "DA_Vi19",
+     "star": 1,
+     "items": [
+      "DA_Bloodthirster",
+      "DA_SteraksGage",
+      "DA_TitansResolve"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 2,
+     "items": [
+      "DA_SpiritVisage",
+      "DA_SteadfastHeart",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zeri19",
+     "star": 1,
+     "items": [
+      "DA_InfinityEdge",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Braum19",
+    "DA_Galio19",
+    "DA_Nunu19",
+    "DA_Bard19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-5"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ekko19",
+      "DA_Lillia19",
+      "DA_Lux19",
+      "DA_Neeko19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Bard19",
+      "DA_Ezreal19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Sett19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.701,
+    "top4": 0.2792,
+    "win": 0.0648,
+    "games": 2607,
+    "playRate": 0.00139
+   }
+  },
+  {
+   "id": "metatft-430061",
+   "name": "奧術大師 梅爾",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "pos": 5
+    },
+    {
+     "id": "DA_DrMundo19",
+     "star": 1,
+     "pos": 1
+    },
+    {
+     "id": "DA_Leona19",
+     "star": 1,
+     "pos": 2
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 2,
+     "items": [
+      "DA_BlueBuff",
+      "DA_RedBuff",
+      "DA_VoidStaff"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 1,
+     "pos": 18
+    },
+    {
+     "id": "DA_Nunu19",
+     "star": 1,
+     "pos": 20
+    },
+    {
+     "id": "DA_Rell19",
+     "star": 1,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "items": [
+      "DA_Crownguard",
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Vladimir19",
+     "star": 1,
+     "items": [
+      "DA_BlueBuff",
+      "DA_JeweledGauntlet",
+      "DA_StrikersFlail"
+     ],
+     "pos": 17
+    }
+   ],
+   "flex": [
+    "DA_Shyvana19",
+    "DA_Karthus19",
+    "DA_Galio19",
+    "DA_Zoe19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Mel19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.812,
+    "top4": 0.2414,
+    "win": 0.0291,
+    "games": 4226,
+    "playRate": 0.00225
+   }
+  },
+  {
+   "id": "metatft-430057",
+   "name": "古典樂 瑟雷西 燼",
+   "tier": "D",
+   "style": "速 9",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Jhin19",
+     "star": 2,
+     "items": [
+      "DA_GuinsoosRageblade",
+      "DA_InfinityEdge",
+      "DA_LastWhisper"
+     ],
+     "pos": 27
+    },
+    {
+     "id": "DA_Nasus19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_RenataGlasc19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_BlueBuff",
+      "DA_HextechGunblade"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Samira19",
+     "star": 2,
+     "pos": 23
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 4
+    },
+    {
+     "id": "DA_Thresh19",
+     "star": 2,
+     "items": [
+      "DA_DragonsClaw",
+      "DA_GargoyleStoneplate",
+      "DA_ProtectorsVow"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Vladimir19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_Morellonomicon",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 17
+    },
+    {
+     "id": "DA_Yuumi19",
+     "star": 2,
+     "pos": 22
+    }
+   ],
+   "flex": [
+    "DA_Garen19",
+    "DA_Leona19",
+    "DA_Katarina19",
+    "DA_Galio19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "2-5"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "3-6"
+    },
+    {
+     "level": 8,
+     "stage": "4-2"
+    },
+    {
+     "level": 9,
+     "stage": "5-2"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Katarina19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_KSante19",
+      "DA_Katarina19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Lucian19",
+      "DA_Nasus19",
+      "DA_RenataGlasc19",
+      "DA_Samira19",
+      "DA_Thresh19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.818,
+    "top4": 0.2689,
+    "win": 0.0557,
+    "games": 6522,
+    "playRate": 0.00347
+   }
+  },
+  {
+   "id": "metatft-430062",
+   "name": "奧術大師 卡爾瑟斯",
+   "tier": "D",
+   "style": "6 級重搜",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Annie19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_IonicSpark",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Karthus19",
+     "star": 3,
+     "items": [
+      "DA_GiantSlayer",
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 21
+    },
+    {
+     "id": "DA_Mel19",
+     "star": 1,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_VoidStaff"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Olaf19",
+     "star": 2,
+     "pos": 1
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Vladimir19",
+     "star": 1,
+     "pos": 9
+    },
+    {
+     "id": "DA_Yorick19",
+     "star": 1,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_WarmogsArmor"
+     ],
+     "pos": 4
+    },
+    {
+     "id": "DA_Zoe19",
+     "star": 2,
+     "pos": 27
+    }
+   ],
+   "flex": [
+    "DA_Zac19",
+    "DA_Taric19",
+    "DA_Braum19",
+    "DA_Viego19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-1"
+    },
+    {
+     "level": 8,
+     "stage": "5-1"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Gnar19",
+      "DA_Karthus19",
+      "DA_Olaf19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Swain19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Annie19",
+      "DA_Karthus19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Annie19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Karthus19",
+      "DA_Mel19",
+      "DA_Swain19",
+      "DA_Taric19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.827,
+    "top4": 0.2511,
+    "win": 0.0262,
+    "games": 2326,
+    "playRate": 0.00124
+   }
+  },
+  {
+   "id": "metatft-430045",
+   "name": "海灘流行樂 札克 星朵拉",
+   "tier": "D",
+   "style": "標準營運",
+   "source": "metatft",
+   "link": "https://www.metatft.com/comps",
+   "units": [
+    {
+     "id": "DA_Ashe19",
+     "star": 2,
+     "pos": 14
+    },
+    {
+     "id": "DA_Graves19",
+     "star": 1,
+     "pos": 16
+    },
+    {
+     "id": "DA_Renekton19",
+     "star": 2,
+     "pos": 8
+    },
+    {
+     "id": "DA_Swain19",
+     "star": 2,
+     "pos": 2
+    },
+    {
+     "id": "DA_Syndra19",
+     "star": 2,
+     "items": [
+      "DA_ArchangelsStaff",
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin"
+     ],
+     "pos": 22
+    },
+    {
+     "id": "DA_Taric19",
+     "star": 2,
+     "pos": 10
+    },
+    {
+     "id": "DA_Zac19",
+     "star": 2,
+     "items": [
+      "DA_GargoyleStoneplate",
+      "DA_SpiritVisage",
+      "DA_SpiritVisage"
+     ],
+     "pos": 3
+    },
+    {
+     "id": "DA_Zoe19",
+     "star": 2,
+     "items": [
+      "DA_JeweledGauntlet",
+      "DA_SpearOfShojin",
+      "DA_StrikersFlail"
+     ],
+     "pos": 21
+    }
+   ],
+   "flex": [
+    "DA_Taliyah19",
+    "DA_Garen19"
+   ],
+   "levelling": [
+    {
+     "level": 4,
+     "stage": "2-1"
+    },
+    {
+     "level": 5,
+     "stage": "3-1"
+    },
+    {
+     "level": 6,
+     "stage": "3-2"
+    },
+    {
+     "level": 7,
+     "stage": "4-1"
+    },
+    {
+     "level": 8,
+     "stage": "4-5"
+    }
+   ],
+   "early": [
+    {
+     "level": 4,
+     "units": [
+      "DA_Annie19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 5,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 6,
+     "units": [
+      "DA_Ashe19",
+      "DA_Renekton19",
+      "DA_Swain19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zoe19"
+     ]
+    },
+    {
+     "level": 7,
+     "units": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Renekton19",
+      "DA_Syndra19",
+      "DA_Taric19",
+      "DA_Zac19"
+     ]
+    }
+   ],
+   "stats": {
+    "avgPlace": 5.867,
+    "top4": 0.2682,
+    "win": 0.0238,
+    "games": 2729,
+    "playRate": 0.00145
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "tft-toolkit",
+  "private": true,
+  "version": "0.3.3",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "data": "node scripts/update-data.mjs",
+    "key": "node scripts/key.mjs",
+    "app": "vite build && electron desktop/main.cjs",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1",
+    "shortcut:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1 -Remove",
+    "app:dev": "electron desktop/main.cjs --dev",
+    "app:test": "vite build && electron desktop/main.cjs --self-test",
+    "daily": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1",
+    "schedule": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule.ps1",
+    "schedule:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule.ps1 -Status",
+    "schedule:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/schedule.ps1 -Remove",
+    "metatft": "node scripts/metatft.mjs",
+    "meta": "node scripts/meta.mjs all",
+    "meta:collect": "node scripts/meta.mjs collect",
+    "meta:build": "node scripts/meta.mjs build",
+    "dist": "vite build && electron-builder --win",
+    "mystats": "node scripts/mystats.mjs",
+    "history": "node scripts/history.mjs",
+    "augments": "node scripts/metatft-augments.mjs"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "description": "聯盟戰棋小工具：陣容排行、對局助手、組隊模擬器、斯米奇解鎖",
+  "author": "Shaowai",
+  "main": "desktop/main.cjs",
+  "tftToolkit": {
+    "dataUrl": "https://tft-toolkit.github.io/data/"
+  },
+  "build": {
+    "appId": "io.github.shaowai.tft-toolkit",
+    "productName": "聯盟戰棋小工具",
+    "executableName": "tft-toolkit",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "public/data/**",
+      "!public/data/my-matches.json",
+      "desktop/**",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "TFT-Toolkit-Setup-${version}.${ext}",
+      "shortcutName": "聯盟戰棋小工具",
+      "createDesktopShortcut": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "tft-toolkit",
+        "repo": "tft-toolkit.github.io",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

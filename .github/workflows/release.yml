@@ -1,0 +1,30 @@
+name: 發佈桌面版
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: 建立 GitHub 發佈
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        run: gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "聯盟戰棋小工具 $GITHUB_REF_NAME" --notes "安裝檔：下載下面的 TFT-Toolkit-Setup-*.exe。已安裝的人打開程式就會自動更新。" --latest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npx electron-builder --win --publish always
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
