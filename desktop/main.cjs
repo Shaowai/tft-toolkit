@@ -72,6 +72,7 @@ function createWindow() {
     minWidth: 420,
     minHeight: 480,
     title: '聯盟戰棋小工具',
+    icon: path.join(__dirname, 'icon.png'),
     backgroundColor: '#0f1117',
     autoHideMenuBar: true,
     show: false,

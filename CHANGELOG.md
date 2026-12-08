@@ -16,6 +16,14 @@
 
 （目前沒有）
 
+## [0.3.9] - 2026-12-08
+
+### 新增
+- 專屬圖示：金框藍色六角棋格裡放一顆白色棋子，下面掛三星徽章，底色用網站的深紫加粉色光暈。原本安裝檔、捷徑、工作列和網頁分頁都是 Electron 或瀏覽器的預設圖示，認不出是這個工具。
+- 圖示原稿是 `build/icon.svg`（大尺寸）和 `build/icon-small.svg`（16～32px 用，拿掉背景和星星、把棋格放大，否則縮小後只剩一團糊）。`build/icon.ico` 由這兩份輸出，16／24／32 用小版、48 以上用大版；electron-builder 用它當 exe、安裝檔和捷徑圖示。
+- 主視窗設定 `desktop/icon.png`，開發模式（`npm run app`）的工作列也看得到新圖示；`npm run shortcut` 建立的捷徑改用 `build/icon.ico`。
+- 網頁加上 `favicon.svg`（小版）、`apple-touch-icon.png` 和 `theme-color`，瀏覽器分頁和手機加到主畫面時會顯示圖示。
+
 ## [0.3.8] - 2026-12-08
 
 ### 新增

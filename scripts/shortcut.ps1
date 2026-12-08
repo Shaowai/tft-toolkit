@@ -28,6 +28,7 @@ $s = $shell.CreateShortcut($lnk)
 $s.TargetPath = $electron
 $s.Arguments = '"' + (Join-Path $root 'desktop\main.cjs') + '"'
 $s.WorkingDirectory = $root
+$s.IconLocation = (Join-Path $root 'build\icon.ico') + ',0'
 $s.Description = '聯盟戰棋小工具（TFT Toolkit）'
 $s.WindowStyle = 1
 $s.Save()
