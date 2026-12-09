@@ -95,7 +95,7 @@ export interface Comp {
   levelling?: { level: number; stage: string }[];
   early?: { level: number; units: string[] }[];
   notes?: string;
-  source: 'demo' | 'riot' | 'custom' | 'metatft' | 'opgg';
+  source: 'demo' | 'riot' | 'custom' | 'metatft' | 'opgg' | 'tw';
   stats?: CompStats;
   link?: string;
   partial?: boolean;

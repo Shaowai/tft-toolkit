@@ -916,3 +916,54 @@ button.big { font-size: 15px; padding: 10px 18px; border-radius: 10px; }
   .recipe-table th, .recipe-table td { width: 30px; height: 30px; padding: 1px; }
   .recipe-table .item-icon, .recipe-table .recipe-img { width: 24px !important; height: 24px !important; }
 }
+
+.ladder-table { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--bg2); }
+.ladder-row { display: grid; grid-template-columns: 56px 84px minmax(140px, 1.4fr) 80px 70px minmax(160px, 1.6fr) 20px; align-items: center; gap: 10px; padding: 7px 14px; border-top: 1px solid var(--line); }
+.ladder-row:first-child { border-top: none; }
+.ladder-row.head { background: var(--panel); color: var(--muted); font-size: 12px; }
+.ladder-row:not(.head):hover { background: var(--panel); }
+.ladder-row .num { text-align: right; font-variant-numeric: tabular-nums; }
+.ladder-row .rank { font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ladder-row.t-C .rank { color: var(--gold); }
+.ladder-row .lp { font-weight: 700; }
+.ladder-row .who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ladder-row .who .muted { margin-left: 2px; }
+.ladder-tier { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); }
+.ladder-tier.t-C { color: #ffe08a; border-color: rgba(240, 192, 75, 0.6); background: rgba(240, 192, 75, 0.12); }
+.ladder-tier.t-GM { color: #ff8a8a; border-color: rgba(239, 91, 91, 0.55); background: rgba(239, 91, 91, 0.12); }
+.ladder-tier.t-M { color: #e0a3ff; border-color: rgba(180, 92, 255, 0.55); background: rgba(180, 92, 255, 0.12); }
+.ladder-tier.t-D { color: #9ccbff; border-color: rgba(79, 179, 255, 0.5); background: rgba(79, 179, 255, 0.1); }
+.ladder-tier.t-E { color: #7fe0b0; border-color: rgba(47, 191, 113, 0.5); background: rgba(47, 191, 113, 0.1); }
+.ladder-tier.t-P { color: #8fe3e0; border-color: rgba(64, 196, 190, 0.5); background: rgba(64, 196, 190, 0.1); }
+.fav-comp a { display: inline-flex; align-items: center; gap: 6px; color: var(--text); text-decoration: none; min-width: 0; }
+.fav-comp a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fav-comp a:hover span { color: var(--accent); }
+.ladder-more { display: block; margin: 14px auto 0; }
+.ladder-row:not(.head) { cursor: pointer; }
+.ladder-row.open { background: var(--panel); }
+.ladder-row .chev { color: var(--muted); text-align: right; }
+.ladder-games { display: flex; flex-direction: column; gap: 6px; padding: 10px 14px 14px; background: var(--bg); border-top: 1px solid var(--line); }
+.lg-row { display: grid; grid-template-columns: 44px 170px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 6px 10px; border-radius: 8px; background: var(--bg2); border-left: 3px solid var(--line); }
+.lg-place { font-weight: 800; font-size: 16px; text-align: center; color: var(--muted); }
+.lg-place.p1 { color: var(--gold); }
+.lg-place.p2 { color: var(--silver); }
+.lg-place.p3 { color: var(--bronze); }
+.lg-place.p4 { color: var(--c2); }
+.lg-row:has(.p1) { border-left-color: var(--gold); }
+.lg-row:has(.p2) { border-left-color: var(--silver); }
+.lg-row:has(.p3) { border-left-color: var(--bronze); }
+.lg-row:has(.p4) { border-left-color: var(--c2); }
+.lg-meta { display: flex; flex-direction: column; min-width: 0; }
+.lg-comp { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.lg-comp a { color: var(--text); text-decoration: none; }
+.lg-comp a:hover { color: var(--accent); }
+.lg-units { display: flex; flex-wrap: wrap; gap: 4px; }
+.lg-use { white-space: nowrap; font-size: 12px; padding: 5px 10px; }
+
+@media (max-width: 720px) {
+  .ladder-row { grid-template-columns: 34px 70px minmax(0, 1fr) 58px; gap: 6px; padding: 7px 10px; font-size: 13px; }
+  .ladder-row > :nth-child(5), .ladder-row > :nth-child(6) { display: none; }
+  .ladder-row { grid-template-columns: 34px 70px minmax(0, 1fr) 58px 16px; }
+  .lg-row { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 8px; }
+  .lg-units { grid-column: 1 / -1; order: 3; }
+}

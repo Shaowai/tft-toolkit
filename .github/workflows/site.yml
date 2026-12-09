@@ -32,7 +32,7 @@ jobs:
       - name: 下載網站上現有的資料（當作底）
         run: |
           base="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data"
-          for f in community-comps.json unit-stats.json comp-history.json augment-stats.json; do
+          for f in community-comps.json unit-stats.json comp-history.json augment-stats.json tw-stats.json tw-ladder.json tw-players.json; do
             curl -sfL "$base/$f" -o "/tmp/$f" && python3 -c "import json,sys; json.load(open('/tmp/$f'))" && cp "/tmp/$f" "public/data/$f" || echo "沒有 $f，用 repo 內的"
           done
 
@@ -45,6 +45,29 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: node scripts/metatft-augments.mjs
+
+      - name: 還原台服對局快取
+        if: github.event_name != 'push'
+        uses: actions/cache/restore@v4
+        with:
+          path: scripts/.cache/riot
+          key: riot-${{ github.run_id }}
+          restore-keys: riot-
+
+      - name: 抓台服排行榜與高分段對局（Riot API）
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 55
+        run: node scripts/riot.mjs --minutes 35
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+
+      - name: 保存台服對局快取
+        if: github.event_name != 'push' && always()
+        uses: actions/cache/save@v4
+        with:
+          path: scripts/.cache/riot
+          key: riot-${{ github.run_id }}
 
       - name: 版本趨勢快照
         if: github.event_name != 'push'

@@ -12,6 +12,7 @@ import ChampionPage from './pages/Champion';
 import CompsPage from './pages/Comps';
 import DatabasePage from './pages/Database';
 import ItemsPage from './pages/Items';
+import LadderPage from './pages/Ladder';
 import OddsPage from './pages/Odds';
 import OverlayPage from './pages/Overlay';
 import PracticePage from './pages/Practice';
@@ -26,6 +27,7 @@ const NAV = [
   { to: '/db', label: '角色資訊' },
 ];
 const MORE = [
+  { to: '/ladder', label: '台服排行榜', hint: '菁英、宗師玩家的分數和常玩陣容，每天更新' },
   { to: '/items', label: '裝備合成', hint: '散件交叉合成表、手上散件能合什麼' },
   { to: '/odds', label: '搜牌機率', hint: '算搜到幾張的機率與期望花費' },
   { to: '/practice', label: '搜牌練習', hint: '照真實機率模擬商店，練手速' },
@@ -187,6 +189,7 @@ function Shell() {
         <Route path="/compare" element={<Navigate to="/" replace />} />
         <Route path="/me" element={<Navigate to="/" replace />} />
         <Route path="/practice" element={<PracticePage />} />
+        <Route path="/ladder" element={<LadderPage />} />
         <Route path="/settings" element={<Navigate to="/" replace />} />
       </Routes>
       <footer className="footer muted small">

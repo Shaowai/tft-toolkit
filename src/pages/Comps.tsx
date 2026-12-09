@@ -13,11 +13,12 @@ import { computeTraits } from '../lib/traits';
 import { desktop } from '../lib/desktop';
 import { compAugments, useAugmentStats, useLockedComp } from '../lib/overlay';
 import { sparkPath, trendOf, useHistory } from '../lib/history';
+import { TW_PREFIX, twComps, useTwStats } from '../lib/tw';
 import type { Comp, Tier } from '../types';
 
 const TIERS: Tier[] = ['S', 'A', 'B', 'C', 'D', 'X'];
 
-type Source = 'metatft' | 'opgg' | 'demo' | 'custom' | 'fav';
+type Source = 'metatft' | 'tw' | 'opgg' | 'demo' | 'custom' | 'fav';
 type Sort = 'tier' | 'avgPlace' | 'playRate' | 'top4';
 
 const pct = (v?: number) => (v == null ? '—' : `${(v * 100).toFixed(1)}%`);
@@ -30,7 +31,10 @@ export default function CompsPage() {
   const { favs, isFav, toggle: toggleFav } = useFavorites();
   const [params, setParams] = useSearchParams();
   const openParam = params.get('open');
+  const tw = useTwStats();
+  const twList = useMemo(() => twComps(community, tw), [community, tw]);
   const initialSource = (): Source => {
+    if (params.get('src') === 'tw' || openParam?.startsWith(TW_PREFIX)) return 'tw';
     if (openParam) {
       const hit = community?.comps.find((c) => c.id === openParam);
       if (hit) return hit.source === 'opgg' ? 'opgg' : 'metatft';
@@ -51,6 +55,7 @@ export default function CompsPage() {
     const t = setTimeout(() => document.getElementById(`comp-${openParam}`)?.scrollIntoView({ block: 'start' }), 250);
     const next = new URLSearchParams(params);
     next.delete('open');
+    next.delete('src');
     setParams(next, { replace: true });
     return () => clearTimeout(t);
   }, []);
@@ -71,7 +76,9 @@ export default function CompsPage() {
   };
 
   const list: Comp[] =
-    source === 'metatft' || source === 'opgg'
+    source === 'tw'
+      ? twList
+      : source === 'metatft' || source === 'opgg'
       ? community?.comps.filter((c) => c.source === source) ?? []
       : source === 'demo'
         ? DEMO_COMPS
@@ -141,6 +148,11 @@ export default function CompsPage() {
               MetaTFT
             </button>
           )}
+          {(twList.length > 0 || source === 'tw') && (
+            <button className={source === 'tw' ? 'on' : ''} onClick={() => setSource('tw')} title={`Riot 官方資料：台服${tw?.rank ?? '高分段'}玩家的對局`}>
+              台服{tw?.rank ?? '高分段'}
+            </button>
+          )}
           {communityCount('opgg') > 0 && (
             <button className={source === 'opgg' ? 'on' : ''} onClick={() => setSource('opgg')}>
               OP.GG
@@ -162,6 +174,20 @@ export default function CompsPage() {
             （{srcInfo.patch} 版{srcInfo.rank ? `，${srcInfo.rank}` : ''}），
             {community.fetchedAt ? new Date(community.fetchedAt).toLocaleString('zh-TW', { dateStyle: 'short', timeStyle: 'short' }) : community.snapshotAt} 擷取。{srcInfo.note}
           </span>
+        </div>
+      )}
+      {source === 'tw' && (
+        <div className="banner">
+          {tw ? (
+            <span>
+              資料來自 Riot 官方 API：台服分數最高的{tw.rank}玩家最近 {tw.days} 天的 {tw.matches.toLocaleString()} 場積分對局（{tw.patch} 版），
+              {new Date(tw.fetchedAt).toLocaleString('zh-TW', { dateStyle: 'short', timeStyle: 'short' })} 更新。陣容分類沿用 MetaTFT 的陣容，
+              共 {tw.matched.toLocaleString()} / {tw.boards.toLocaleString()} 個盤面對得上；出裝是這些陣容拿到前四的玩家最常做的裝備{tw.hasAugments ? '，海克斯是他們最常選的' : ''}。
+              樣本比全球少，場次少的陣容數字會跳動比較大。
+            </span>
+          ) : (
+            <span>台服資料還沒準備好，每天更新一次。</span>
+          )}
         </div>
       )}
       {source === 'demo' && (

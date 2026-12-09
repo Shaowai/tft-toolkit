@@ -1,7 +1,7 @@
 {
   "name": "tft-toolkit",
   "private": true,
-  "version": "0.3.9",
+  "version": "0.4.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -20,7 +20,8 @@
     "metatft": "node scripts/metatft.mjs",
     "dist": "vite build && electron-builder --win",
     "history": "node scripts/history.mjs",
-    "augments": "node scripts/metatft-augments.mjs"
+    "augments": "node scripts/metatft-augments.mjs",
+    "riot": "node scripts/riot.mjs"
   },
   "dependencies": {
     "electron-updater": "^6.8.11"
