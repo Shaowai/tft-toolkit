@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import { HashRouter, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { chibiImg, useIonicChibis } from './components/Chibi';
 import { ChibiDock } from './components/ChibiDock';
@@ -20,42 +19,16 @@ import SmeechPage from './pages/Smeech';
 
 const NAV = [
   { to: '/', label: '陣容排行', end: true },
+  { to: '/ladder', label: '台服排行榜', hint: '台服頂尖玩家的分數、最近對局和常玩陣容，每天更新' },
   { to: '/assist', label: '對局助手' },
   { to: '/builder', label: '組隊模擬器' },
   { to: '/smeech', label: '斯米奇解鎖' },
   { to: '/augments', label: '海克斯排行' },
   { to: '/db', label: '角色資訊' },
-];
-const MORE = [
-  { to: '/ladder', label: '台服排行榜', hint: '菁英、宗師玩家的分數和常玩陣容，每天更新' },
   { to: '/items', label: '裝備合成', hint: '散件交叉合成表、手上散件能合什麼' },
   { to: '/odds', label: '搜牌機率', hint: '算搜到幾張的機率與期望花費' },
   { to: '/practice', label: '搜牌練習', hint: '照真實機率模擬商店，練手速' },
 ];
-
-function MoreMenu() {
-  const loc = useLocation();
-  const [open, setOpen] = useState(false);
-  useEffect(() => setOpen(false), [loc.pathname]);
-  const active = MORE.some((m) => loc.pathname === m.to);
-  return (
-    <div className={`nav-more ${open ? 'open' : ''}`} onMouseLeave={() => setOpen(false)}>
-      <button className={`nav-more-btn ${active ? 'active' : ''}`} onClick={() => setOpen(!open)} onMouseEnter={() => setOpen(true)}>
-        {active ? MORE.find((m) => m.to === loc.pathname)?.label : '更多'} ▾
-      </button>
-      {open && (
-        <div className="nav-more-menu">
-          {MORE.map((m) => (
-            <NavLink key={m.to} to={m.to} className={({ isActive }) => (isActive ? 'active' : '')}>
-              <b>{m.label}</b>
-              <small>{m.hint}</small>
-            </NavLink>
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
 
 function GameModeButton() {
   const st = useOverlayState();
@@ -162,12 +135,11 @@ function Shell() {
         </NavLink>
         <nav>
           {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to} end={n.end} className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink key={n.to} to={n.to} end={n.end} title={n.hint} className={({ isActive }) => (isActive ? 'active' : '')}>
               {n.label}
             </NavLink>
           ))}
         </nav>
-        <MoreMenu />
         <GameModeButton />
         <UpdateBadge />
         <DownloadButton />

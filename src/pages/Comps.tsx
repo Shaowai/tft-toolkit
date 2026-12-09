@@ -12,7 +12,7 @@ import { buildGuide, relatedAugments, type GuidePart } from '../lib/guide';
 import { computeTraits } from '../lib/traits';
 import { desktop } from '../lib/desktop';
 import { compAugments, useAugmentStats, useLockedComp } from '../lib/overlay';
-import { sparkPath, trendOf, useHistory } from '../lib/history';
+import { trendOf, useHistory } from '../lib/history';
 import { TW_PREFIX, twComps, useTwStats } from '../lib/tw';
 import type { Comp, Tier } from '../types';
 
@@ -395,24 +395,7 @@ function CompRow({
               </div>
             </div>
           </div>
-          {trend && trend.series.length >= 2 && (
-            <div className="trend-chart">
-              <h4>平均名次走勢（最近 {trend.series.length} 次更新，往上＝變強）</h4>
-              <svg viewBox="0 0 240 44" preserveAspectRatio="none">
-                <path d={sparkPath(trend.series, 240, 44)} fill="none" stroke="url(#trendGrad)" strokeWidth="2.5" strokeLinejoin="round" />
-                <defs>
-                  <linearGradient id="trendGrad" x1="0" x2="1">
-                    <stop offset="0" stopColor="#45e6ff" />
-                    <stop offset="1" stopColor="#ff5fb8" />
-                  </linearGradient>
-                </defs>
-              </svg>
-              <div className="trend-axis small muted">
-                <span>{trend.series[0].date.slice(5)}（{trend.series[0].a.toFixed(2)}）</span>
-                <span>{trend.series[trend.series.length - 1].date.slice(5)}（{trend.series[trend.series.length - 1].a.toFixed(2)}）</span>
-              </div>
-            </div>
-          )}
+          {trend && trend.series.length >= 2 && <TrendChart series={trend.series} />}
           <CompBoard comp={comp} />
           <CompGuide comp={comp} />
           {comp.partial && (
@@ -619,5 +602,45 @@ function GuideParts({ parts }: { parts: GuidePart[] }) {
         );
       })}
     </span>
+  );
+}
+
+function TrendChart({ series }: { series: { date: string; a: number }[] }) {
+  const first = series[0];
+  const last = series[series.length - 1];
+  const delta = Math.round((last.a - first.a) * 100) / 100;
+  const W = 300;
+  const H = 64;
+  const pad = 8;
+  const lo = Math.min(...series.map((s) => s.a));
+  const hi = Math.max(...series.map((s) => s.a));
+  const mid = (lo + hi) / 2;
+  const span = Math.max(hi - lo, 0.4);
+  const x = (i: number) => pad + (i / (series.length - 1)) * (W - pad * 2);
+  const y = (a: number) => H / 2 + ((a - mid) / span) * (H - pad * 2);
+  const verdict = Math.abs(delta) < 0.03 ? '持平' : delta < 0 ? `變強 ${Math.abs(delta).toFixed(2)}` : `變弱 ${delta.toFixed(2)}`;
+  const tone = Math.abs(delta) < 0.03 ? 'flat' : delta < 0 ? 'up' : 'down';
+  return (
+    <div className="trend-chart">
+      <div className="trend-head">
+        <h4>平均名次走勢</h4>
+        <span className="small muted">
+          {first.date.slice(5)} 平均 {first.a.toFixed(2)} 名 → {last.date.slice(5)} 平均 {last.a.toFixed(2)} 名
+        </span>
+        <span className={`trend-verdict ${tone}`}>{verdict}</span>
+      </div>
+      {series.length >= 3 && (
+        <svg className="trend-svg" viewBox={`0 0 ${W} ${H}`} width={W} height={H} role="img" aria-label="平均名次走勢，越往上名次越好">
+          <line x1={pad} x2={W - pad} y1={H / 2} y2={H / 2} className="trend-grid" />
+          <polyline points={series.map((s, i) => `${x(i)},${y(s.a)}`).join(' ')} className="trend-line" />
+          {series.map((s, i) => (
+            <circle key={s.date} cx={x(i)} cy={y(s.a)} r={i === series.length - 1 ? 3.5 : 2.5} className="trend-dot">
+              <title>{`${s.date}：平均 ${s.a.toFixed(2)} 名`}</title>
+            </circle>
+          ))}
+        </svg>
+      )}
+      {series.length >= 3 && <div className="small muted">每點是一次每日更新，越往上名次越好；滑鼠停在點上看數字。</div>}
+    </div>
   );
 }

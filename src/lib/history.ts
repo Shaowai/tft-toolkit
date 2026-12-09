@@ -48,14 +48,3 @@ export function trendOf(comp: Comp, hist: HistFile | null, today: string): Trend
   if (!p) return { isNew: true, delta: null, prevTier: null, since: prev.date, series };
   return { isNew: false, delta: Math.round((comp.stats.avgPlace - p.a) * 100) / 100, prevTier: p.t, since: prev.date, series };
 }
-
-export function sparkPath(series: { a: number }[], w = 120, h = 30) {
-  if (series.length < 2) return '';
-  const as = series.map((s) => s.a);
-  const lo = Math.min(...as);
-  const hi = Math.max(...as);
-  const span = hi - lo || 0.1;
-  return series
-    .map((s, i) => `${i ? 'L' : 'M'}${((i / (series.length - 1)) * w).toFixed(1)} ${(((s.a - lo) / span) * (h - 4) + 2).toFixed(1)}`)
-    .join(' ');
-}
