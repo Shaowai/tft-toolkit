@@ -14,7 +14,10 @@
 
 ## [未發佈]
 
-（目前沒有）
+### 變更
+- README 更新：補上台服排行榜、台服統計與玩家對戰紀錄、Riot API 的使用方式（只在 GitHub Actions 伺服器端呼叫、金鑰只放加密 Secret）、`npm run riot` 與 `.env`／Secret 的設定、檢查更新按鈕與 F5；拿掉已經不存在的「更多」選單標示。
+- README 註明原始碼只公開供參考，不是開源專案、沒有授權條款，未經同意請勿複製、修改或再散布。MetaTFT 還沒回覆同意使用資料前，先不以開源專案對外宣傳。
+- GitHub repo 簡介改成現在的功能（拿掉已移除的「我的戰績」），並加上 `tft`、`teamfight-tactics`、`traditional-chinese` 主題標籤。
 
 ## [0.4.1] - 2026-12-09
 
