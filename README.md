@@ -47,7 +47,7 @@
 ## 資料來源
 
 - **遊戲資料**：Riot 官方 Data Dragon、CommunityDragon；S19 的羈絆、技能與數值補充自 MetaTFT 的繁中遊戲文字。
-- **陣容、出裝、站位、強化評級**：整理自 [MetaTFT](https://www.metatft.com/)（白金以上、最近 3 天），每天台灣時間 06:00 更新。數據的著作權屬於 MetaTFT 與原作者，本工具與 MetaTFT 無關。
+- **陣容、出裝、站位、強化評級**：整理自 [MetaTFT](https://www.metatft.com/)（白金以上、最近 3 天），每天台灣時間約 05:17、17:17 各更新一次（GitHub 排程可能延遲）。數據的著作權屬於 MetaTFT 與原作者，本工具與 MetaTFT 無關。
 - **台服排行榜、台服陣容統計、玩家對戰紀錄**：每天由 GitHub Actions 在伺服器端呼叫 Riot 官方 API（TFT-LEAGUE-V1、ACCOUNT-V1、TFT-MATCH-V1）抓取台服高分段的排行榜與積分對局，統計後輸出成靜態 JSON。API 金鑰只存在 GitHub Actions 的加密 Secret，網站和桌面版都不會直接呼叫 Riot API。Riot 的對局資料沒有強化符文，所以台服統計只有名次與出裝；強化符文也不顯示勝率或平均名次。
 - **示範陣容**：依羈絆手動編排，不是統計資料。
 
@@ -84,7 +84,7 @@ npm run dev
 
 ### 發佈
 
-- **網站**：推送到 `main` 後由 GitHub Actions 建置並部署到 GitHub Pages；每天台灣時間 06:00 也會自動抓新資料（MetaTFT、Riot API）重新部署（資料不提交回 repo）。
+- **網站**：推送到 `main` 後由 GitHub Actions 建置並部署到 GitHub Pages；每天台灣時間約 05:17、17:17 也會自動抓新資料（MetaTFT、Riot API）重新部署，GitHub 的排程偶爾會延遲（資料不提交回 repo）。
 - **桌面版**：修改 `package.json` 的版本號，推送 `v` 開頭的標籤（例如 `v0.3.4`），GitHub Actions 會打包安裝檔並發佈到 Releases，已安裝的人會自動更新。
 - 每次改版請更新 [CHANGELOG.md](CHANGELOG.md)。
 
