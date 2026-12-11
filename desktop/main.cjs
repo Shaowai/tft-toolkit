@@ -10,7 +10,7 @@ const DEV = process.argv.includes('--dev');
 const DEV_URL = 'http://localhost:5173/';
 const PKG = require('../package.json');
 const DATA_URL = process.env.TFT_DATA_URL ?? PKG.tftToolkit?.dataUrl ?? '';
-const SYNC_FILES = ['set.json', 'community-comps.json', 'unit-stats.json', 'comp-history.json', 'augment-stats.json'];
+const SYNC_FILES = ['set.json', 'community-comps.json', 'unit-stats.json', 'comp-history.json', 'augment-stats.json', 'tw-stats.json', 'tw-ladder.json', 'tw-players.json'];
 const userData = () => path.join(app.getPath('userData'), 'data');
 
 const settingsFile = () => path.join(app.getPath('userData'), 'overlay-settings.json');
@@ -114,8 +114,10 @@ function createWindow() {
     if (input.key === 'F5' || (input.control && input.key.toLowerCase() === 'r')) {
       e.preventDefault();
       if (installUpdate()) return;
-      win.webContents.reload();
       checkUpdates();
+      Promise.race([syncData(), new Promise((r) => setTimeout(r, 5000))]).finally(() => {
+        if (win && !win.isDestroyed()) win.webContents.reload();
+      });
     } else if (input.key === 'F12') {
       win.webContents.toggleDevTools();
       e.preventDefault();
@@ -305,10 +307,10 @@ async function syncData() {
   if (!DATA_URL || !app.isPackaged) return 0;
   let changed = 0;
   fs.mkdirSync(userData(), { recursive: true });
-  for (const f of SYNC_FILES) {
+  await Promise.all(SYNC_FILES.map(async (f) => {
     try {
       const r = await net.fetch(`${DATA_URL}${f}?t=${Date.now()}`, { cache: 'no-store' });
-      if (!r.ok) continue;
+      if (!r.ok) return;
       const text = await r.text();
       const remote = JSON.parse(text);
       const own = path.join(userData(), f);
@@ -320,7 +322,7 @@ async function syncData() {
       }
     } catch {
     }
-  }
+  }));
   return changed;
 }
 

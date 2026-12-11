@@ -14,7 +14,14 @@
 
 ## [未發佈]
 
+（目前沒有）
+
+## [0.4.2] - 2026-12-11
+
 ### 修正
+- 桌面版開啟時同步的資料檔清單（`desktop/main.cjs` 的 `SYNC_FILES`）沒有加上 `tw-stats.json`、`tw-ladder.json`、`tw-players.json`，安裝檔裡也沒有這三個檔（它們不在 repo 裡），所以桌面版的台服分頁和台服排行榜一直顯示「還沒準備好」。現在一起同步。
+- 同步改成八個檔同時下載：原本一個一個抓，加上 `tw-players.json`（約 1.3MB）後很容易超過開啟時等待的 4 秒，視窗會先用舊資料打開。
+- 桌面版按 F5／Ctrl+R 會先同步資料（最多等 5 秒）再重新載入，原本只重新載入、不會去抓新資料，要等每 3 小時一次的背景同步或重開程式。
 - 每日流程「下載網站上現有的資料」用的網址是 `https://<owner>.github.io/<repo>/data`，repo 改名成 `tft-toolkit.github.io` 之後網站在根目錄，這個網址一直是 404，所以每次都退回 repo 裡舊的資料檔。結果：push 觸發的部署會把台服資料（`tw-*.json` 不在 repo 裡）整個洗掉、把 MetaTFT 資料換回 repo 裡的舊版；`comp-history.json` 也每次從舊檔重來，趨勢只累積到 2 天。現在 repo 名稱是 `<owner>.github.io` 時改用 `https://<owner>.github.io/data`。
 
 ### 變更
