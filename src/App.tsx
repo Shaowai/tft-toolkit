@@ -5,7 +5,7 @@ import { SetDataProvider, useGame } from './data/SetDataContext';
 import { desktop, DOWNLOAD_URL, useOverlayState, useUpdateState } from './lib/desktop';
 import { useFx } from './lib/fx';
 import AssistPage from './pages/Assist';
-import AugmentsPage from './pages/Augments';
+import RanksPage from './pages/Ranks';
 import BuilderPage from './pages/Builder';
 import ChampionPage from './pages/Champion';
 import CompsPage from './pages/Comps';
@@ -23,7 +23,7 @@ const NAV = [
   { to: '/assist', label: '對局助手' },
   { to: '/builder', label: '組隊模擬器' },
   { to: '/smeech', label: '斯米奇解鎖' },
-  { to: '/augments', label: '海克斯排行' },
+  { to: '/augments', label: '海克斯/裝備', hint: '海克斯強化評級與裝備統計排行，可切換' },
   { to: '/db', label: '角色資訊' },
   { to: '/items', label: '裝備合成', hint: '散件交叉合成表、手上散件能合什麼' },
   { to: '/odds', label: '搜牌機率', hint: '算搜到幾張的機率與期望花費' },
@@ -157,7 +157,7 @@ function Shell() {
         <Route path="/ionic" element={<Navigate to="/" replace />} />
         <Route path="/champion/:id" element={<ChampionPage />} />
         <Route path="/assist" element={<AssistPage />} />
-        <Route path="/augments" element={<AugmentsPage />} />
+        <Route path="/augments" element={<RanksPage />} />
         <Route path="/compare" element={<Navigate to="/" replace />} />
         <Route path="/me" element={<Navigate to="/" replace />} />
         <Route path="/practice" element={<PracticePage />} />

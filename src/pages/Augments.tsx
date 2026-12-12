@@ -37,7 +37,7 @@ interface Row {
   traitHits: string[];
 }
 
-export default function AugmentsPage() {
+export default function AugmentRank() {
   const data = useGame();
   const [load, setLoad] = useState<Load>({ state: 'loading' });
   const [tier, setTier] = useState(0);
@@ -109,24 +109,15 @@ export default function AugmentsPage() {
   }, [rows, tier, q, comp, onlyRelated]);
 
   if (load.state === 'loading') {
-    return (
-      <div className="page aug-page">
-        <p className="empty">載入強化符文資料中…</p>
-      </div>
-    );
+    return <p className="empty">載入強化符文資料中…</p>;
   }
   if (load.state === 'missing') {
     return (
-      <div className="page aug-page">
-        <div className="page-head">
-          <h1>海克斯強化排行</h1>
-        </div>
-        <div className="panel aug-missing">
-          <p>{load.reason}</p>
-          <p>
-            請在專案資料夾執行 <code>{SCRIPT}</code>，從 MetaTFT 下載強化符文評級後重新整理這一頁。
-          </p>
-        </div>
+      <div className="panel aug-missing">
+        <p>{load.reason}</p>
+        <p>
+          請在專案資料夾執行 <code>{SCRIPT}</code>，從 MetaTFT 下載強化符文評級後重新整理這一頁。
+        </p>
       </div>
     );
   }
@@ -135,14 +126,11 @@ export default function AugmentsPage() {
   const fetched = new Date(f.fetchedAt).toLocaleString('zh-TW', { dateStyle: 'short', timeStyle: 'short' });
 
   return (
-    <div className="page aug-page">
-      <div className="page-head">
-        <h1>海克斯強化排行</h1>
-        <span className="muted small">
-          資料來源：<a href="https://www.metatft.com/" target="_blank" rel="noreferrer">MetaTFT</a>
-          {f.tierList ? `（評級：${f.tierList.author}）` : ''} · {f.patch ? `${f.patch} 版 · ` : ''}
-          {fetched} 擷取
-        </span>
+    <>
+      <div className="muted small rank-src">
+        資料來源：<a href="https://www.metatft.com/" target="_blank" rel="noreferrer">MetaTFT</a>
+        {f.tierList ? `（評級：${f.tierList.author}）` : ''} · {f.patch ? `${f.patch} 版 · ` : ''}
+        {fetched} 擷取
       </div>
 
       <div className="banner info">
@@ -241,6 +229,6 @@ export default function AugmentsPage() {
           {comp ? ' 「推薦」來自 MetaTFT 的陣容建議；羈絆標籤表示這個強化符文和陣容的主要羈絆有關。' : ''}
         </div>
       </section>
-    </div>
+    </>
   );
 }

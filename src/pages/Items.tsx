@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ItemIcon, ItemTip } from '../components/Icons';
 import { Tooltip } from '../components/Tooltip';
 import { useGame } from '../data/SetDataContext';
@@ -153,6 +154,9 @@ export default function ItemsPage() {
             ))}
           </div>
           <input className="search" placeholder="搜尋裝備名稱或說明" value={q} onChange={(e) => setQ(e.target.value)} />
+          <Link className="small" to={`/augments?tab=items&cat=${list}`}>
+            看{LISTS.find((l) => l.key === list)?.label}排行 →
+          </Link>
         </div>
         <div className="card-grid">
           {data.items
