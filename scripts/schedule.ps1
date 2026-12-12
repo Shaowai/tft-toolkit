@@ -35,7 +35,7 @@ $arg = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$daily`" 
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg -WorkingDirectory (Split-Path -Parent $PSScriptRoot)
 $trigger = New-ScheduledTaskTrigger -Daily -At $at
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Description '從 MetaTFT 更新 TFT 陣容排行、站位與裝備（tft-toolkit）' -Force | Out-Null
+Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Description '從網站下載最新的陣容、台服排行榜與統計資料到本機（tft-toolkit）' -Force | Out-Null
 
-Write-Host "已設定：每天 $Time 從 MetaTFT 更新陣容（$Rank 以上）。"
+Write-Host "已設定：每天 $Time 從網站下載最新資料到本機（加 -Scrape 給 daily.ps1 才會在本機重抓 MetaTFT）。"
 Write-Host '查看狀態：npm run schedule:status　移除：npm run schedule:remove'

@@ -1,6 +1,7 @@
 ﻿param(
   [string]$Rank = 'PLATINUM',
-  [int]$Days = 3
+  [int]$Days = 3,
+  [switch]$Scrape
 )
 
 $ErrorActionPreference = 'Continue'
@@ -23,6 +24,12 @@ function Invoke-Step([string]$title, [string]$args_) {
   $c = $LASTEXITCODE
   "=== $title 結束 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')，結束碼 $c ===" | Out-File -FilePath $log -Append -Encoding utf8
   return $c
+}
+
+if (-not $Scrape) {
+  $code = Invoke-Step '下載網站上的最新資料' "scripts\pull-data.mjs"
+  Get-ChildItem -Path $logDir -Filter 'daily-*.log' | Sort-Object Name -Descending | Select-Object -Skip 14 | Remove-Item -Force
+  exit $code
 }
 
 $code = Invoke-Step 'MetaTFT 陣容' "scripts\metatft.mjs --rank $Rank --days $Days"

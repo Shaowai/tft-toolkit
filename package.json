@@ -4,11 +4,11 @@
   "version": "0.4.2",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node scripts/pull-data.mjs --quiet && vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "data": "node scripts/update-data.mjs",
-    "app": "vite build && electron desktop/main.cjs",
+    "app": "node scripts/pull-data.mjs --quiet && vite build && electron desktop/main.cjs",
     "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1",
     "shortcut:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/shortcut.ps1 -Remove",
     "app:dev": "electron desktop/main.cjs --dev",
@@ -21,7 +21,8 @@
     "dist": "vite build && electron-builder --win",
     "history": "node scripts/history.mjs",
     "augments": "node scripts/metatft-augments.mjs",
-    "riot": "node scripts/riot.mjs"
+    "riot": "node scripts/riot.mjs",
+    "pull": "node scripts/pull-data.mjs"
   },
   "dependencies": {
     "electron-updater": "^6.8.11"

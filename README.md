@@ -60,16 +60,17 @@ npm run dev
 
 | 指令 | 用途 |
 | --- | --- |
-| `npm run dev` | 開發伺服器 |
+| `npm run dev` | 先從網站下載最新資料，再開開發伺服器 |
 | `npm run build` | 建置網站到 `dist` |
 | `npm run data` | 更新遊戲資料（換賽季、改版後） |
 | `npm run metatft` | 從 MetaTFT 抓陣容與英雄統計（約 10 分鐘） |
 | `npm run augments` | 從 MetaTFT 抓強化評級與陣容推薦強化 |
+| `npm run pull` | 從網站下載最新的資料檔到 `public/data`（陣容、統計、台服資料；只有網站上比較新才覆蓋，約 2 秒） |
 | `npm run riot` | 用 Riot API 抓台服排行榜、高分段對局並統計（需要 `RIOT_API_KEY`，預設抓 35 分鐘；`node scripts/riot.mjs --help` 看參數） |
 | `npm run history` | 存一筆版本趨勢快照 |
 | `npm run app` | 建置後用桌面程式開啟；`npm run app:dev` 連開發伺服器，`npm run app:test` 自動檢查後關閉 |
 | `npm run shortcut` | 在桌面建立捷徑（`npm run shortcut:remove` 刪除） |
-| `npm run schedule` | 在 Windows 工作排程器建立每日 06:00 的資料更新（`schedule:status` 查看、`schedule:remove` 移除、`daily` 手動跑一次） |
+| `npm run schedule` | 在 Windows 工作排程器建立每日 06:00 從網站下載最新資料（`schedule:status` 查看、`schedule:remove` 移除、`daily` 手動跑一次；`daily.ps1 -Scrape` 改成在本機重抓 MetaTFT） |
 | `npm run dist` | 在本機打包安裝檔（輸出到 `release\`） |
 
 帶參數時請用 `node` 直接執行，例如 `node scripts/metatft.mjs --rank DIAMOND`（PowerShell 的 `npm run` 會吃掉 `--`）。
